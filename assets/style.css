@@ -1142,6 +1142,61 @@ table.compare .no { color: #b4232a; font-weight: 800; }
   letter-spacing: -.01em;
 }
 
+/* ---------- 2·3·4호 모델 테마 ---------- */
+.m-airmade  { --mc: #1d6fd6; --mc-soft: #e7f0ff; --mc-tint: #f4f8ff; }
+.m-winix    { --mc: #0e7c66; --mc-soft: #e2f3ee; --mc-tint: #f0f9f6; }
+.m-lezen    { --mc: #b45309; --mc-soft: #fdeede; --mc-tint: #fef8f1; }
+.m-widoore  { --mc: #6d28d9; --mc-soft: #efe8fd; --mc-tint: #f7f3fe; }
+.m-pinkfong { --mc: #d6336c; --mc-soft: #fde7ef; --mc-tint: #fef4f8; }
+.m-bebefin  { --mc: #c2410c; --mc-soft: #fdeadf; --mc-tint: #fef6f1; }
+.m-tulip    { --mc: #b01e6b; --mc-soft: #fbe6f1; --mc-tint: #fdf3f9; }
+.m-usborne  { --mc: #2f6b3a; --mc-soft: #e4f2e4; --mc-tint: #f3faf3; }
+.m-fess     { --mc: #7c3aed; --mc-soft: #efe8fd; --mc-tint: #f7f3fe; }
+.m-fessau   { --mc: #1d4ed8; --mc-soft: #e6edff; --mc-tint: #f4f7ff; }
+.m-cozal    { --mc: #be123c; --mc-soft: #fde8ec; --mc-tint: #fef4f6; }
+.m-physiomer { --mc: #0284c7; --mc-soft: #e0f2fe; --mc-tint: #f2faff; }
+
+/* 링크 준비 중(비활성) 버튼 — data-coupas="pending" */
+.btn-buy.is-pending,
+.btn-buy.is-pending:hover,
+.btn-buy.is-pending:active {
+  background: #f3f0ea;
+  color: #6d6458;
+  border: 1px dashed var(--line-strong);
+  box-shadow: none;
+  transform: none;
+  cursor: default;
+}
+.btn-buy.is-pending .arrow { opacity: .35; }
+.btn-buy.is-pending small { opacity: .8; }
+
+/* 약국 판매 등 온라인 링크 없음 버튼 */
+.btn-buy.is-offline,
+.btn-buy.is-offline:hover,
+.btn-buy.is-offline:active {
+  background: #eef4f3;
+  color: #3f5a55;
+  border: 1px dashed #b9d3cd;
+  box-shadow: none;
+  transform: none;
+  cursor: default;
+}
+.btn-buy.is-offline .arrow { display: none; }
+
+/* 비교표 안내 박스 */
+.caution-box {
+  background: #fdf7ef;
+  border: 1px solid #f0e0c8;
+  border-left: 4px solid var(--warn);
+  border-radius: var(--radius-sm);
+  padding: 14px 17px;
+  margin: 16px 0;
+  font-size: .92rem;
+  color: var(--ink-soft);
+}
+.caution-box p { margin: 0; color: inherit; }
+.caution-box p + p { margin-top: 6px; }
+
 /* ---------- 유틸 ---------- */
 .mt-0 { margin-top: 0; }
 .center { text-align: center; }
