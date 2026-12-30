@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="카운터탑 6인용 식기세척기 4종 비교 일러스트">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dff0eb"/>
+      <stop offset=".55" stop-color="#f1f5ef"/>
+      <stop offset="1" stop-color="#faf5eb"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f1f8f6"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#145c52" flood-opacity=".16"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1080" cy="70" r="150" fill="#ffffff" opacity=".38"/>
+  <circle cx="60" cy="640" r="120" fill="#bfe2d9" opacity=".35"/>
+  <circle cx="540" cy="600" r="60" fill="#f3e2c0" opacity=".45"/>
+
+  <!-- dishwasher illustration -->
+  <g filter="url(#soft)">
+    <ellipse cx="280" cy="602" rx="205" ry="22" fill="#145c52" opacity=".12"/>
+    <rect x="95" y="145" width="370" height="440" rx="36" fill="url(#body)" stroke="#145c52" stroke-width="7"/>
+    <line x1="95" y1="238" x2="465" y2="238" stroke="#145c52" stroke-width="5"/>
+    <circle cx="132" cy="192" r="11" fill="#145c52"/>
+    <circle cx="168" cy="192" r="11" fill="#9fd3c9"/>
+    <rect x="310" y="174" width="118" height="36" rx="10" fill="#145c52"/>
+    <circle cx="330" cy="192" r="5" fill="#bfe2d9"/>
+    <rect x="344" y="189" width="66" height="6" rx="3" fill="#bfe2d9"/>
+
+    <rect x="128" y="272" width="304" height="282" rx="24" fill="#d6ede7" stroke="#145c52" stroke-width="5"/>
+    <rect x="156" y="300" width="248" height="226" rx="18" fill="#ffffff" stroke="#145c52" stroke-width="4"/>
+
+    <!-- plates -->
+    <circle cx="218" cy="428" r="46" fill="#e6f5f0" stroke="#145c52" stroke-width="4"/>
+    <circle cx="218" cy="428" r="27" fill="none" stroke="#9fd3c9" stroke-width="3"/>
+    <circle cx="344" cy="428" r="46" fill="#e6f5f0" stroke="#145c52" stroke-width="4"/>
+    <circle cx="344" cy="428" r="27" fill="none" stroke="#9fd3c9" stroke-width="3"/>
+    <!-- baby bottle -->
+    <rect x="267" y="348" width="28" height="104" rx="12" fill="#ffffff" stroke="#145c52" stroke-width="4"/>
+    <rect x="273" y="334" width="16" height="18" rx="6" fill="#9fd3c9" stroke="#145c52" stroke-width="4"/>
+    <path d="M274 376 h14 M274 392 h14 M274 408 h14" stroke="#9fd3c9" stroke-width="3" stroke-linecap="round"/>
+    <!-- water drops -->
+    <path d="M198 486 q-7 10 0 17 q7 -7 0 -17 Z" fill="#7cc7bb"/>
+    <path d="M362 492 q-6 9 0 15 q6 -6 0 -15 Z" fill="#7cc7bb"/>
+    <circle cx="280" cy="492" r="4" fill="#7cc7bb"/>
+  </g>
+
+  <!-- steam -->
+  <g fill="none" stroke="#145c52" stroke-width="6" stroke-linecap="round" opacity=".42">
+    <path d="M398 128 q14 -20 0 -40 q-14 -20 0 -38"/>
+    <path d="M432 118 q12 -18 0 -36"/>
+    <path d="M170 130 q14 -20 0 -40"/>
+  </g>
+  <!-- sparkles -->
+  <g fill="#e0a83c">
+    <path d="M64 116 l6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6 Z"/>
+    <path d="M500 572 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5 Z"/>
+  </g>
+  <g fill="#145c52" opacity=".5">
+    <circle cx="486" cy="148" r="5"/>
+    <circle cx="52" cy="500" r="4"/>
+  </g>
+
+  <!-- right text block -->
+  <text x="560" y="126" font-family="'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="20" font-weight="700" fill="#145c52" letter-spacing="1">살림 · 육아 가전 비교 노트</text>
+
+  <text x="560" y="232" font-family="'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="62" font-weight="800" fill="#1f2a37" letter-spacing="-1.5">카운터탑 6인용</text>
+  <text x="560" y="314" font-family="'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="62" font-weight="800" fill="#145c52" letter-spacing="-1.5">식기세척기 4종 비교</text>
+  <rect x="560" y="338" width="86" height="7" rx="3.5" fill="#e0a83c"/>
+
+  <g font-family="'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="24">
+    <rect x="560" y="378" width="570" height="54" rx="16" fill="#ffffff" stroke="#d9d2c5" stroke-width="2"/>
+    <circle cx="592" cy="405" r="8" fill="#1f4bd8"/>
+    <text x="614" y="414" font-weight="700" fill="#1f2a37">삼성 비스포크 DW30FB305</text>
+    <text x="1110" y="414" text-anchor="end" font-weight="800" fill="#145c52">701,200원</text>
+
+    <rect x="560" y="442" width="570" height="54" rx="16" fill="#ffffff" stroke="#d9d2c5" stroke-width="2"/>
+    <circle cx="592" cy="469" r="8" fill="#0e7c66"/>
+    <text x="614" y="478" font-weight="700" fill="#1f2a37">쿠쿠 더 슬림 CDW-D0620TWE</text>
+    <text x="1110" y="478" text-anchor="end" font-weight="800" fill="#145c52">382,100원</text>
+
+    <rect x="560" y="506" width="570" height="54" rx="16" fill="#ffffff" stroke="#d9d2c5" stroke-width="2"/>
+    <circle cx="592" cy="533" r="8" fill="#7c3aed"/>
+    <text x="614" y="542" font-weight="700" fill="#1f2a37">쉐프본 워시폴8 AI</text>
+    <text x="1110" y="542" text-anchor="end" font-weight="800" fill="#145c52">489,000원</text>
+
+    <rect x="560" y="570" width="570" height="54" rx="16" fill="#fbf3f3" stroke="#e7c9c9" stroke-width="2"/>
+    <circle cx="592" cy="597" r="8" fill="#b4235a"/>
+    <text x="614" y="606" font-weight="700" fill="#5c5560">LG 디오스 오브제컬렉션 DTC2NH</text>
+    <text x="1110" y="606" text-anchor="end" font-weight="800" fill="#a12a2a">품절</text>
+  </g>
+</svg>
