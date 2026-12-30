@@ -4,38 +4,112 @@
 GitHub Pages로 배포되며, 정적 HTML/CSS만 사용합니다(빌드 과정 없음).
 
 - 라이브 사이트: https://logusnaro.github.io/baby-home-picks/
-- 1호 글(식기세척기): https://logusnaro.github.io/baby-home-picks/posts/dishwasher-2026.html (짧은 주소 `/1`)
-- 2호 글(대용량 가습기): https://logusnaro.github.io/baby-home-picks/posts/humidifier-2026.html (짧은 주소 `/2`)
-- 3호 글(돌아기 사운드북): https://logusnaro.github.io/baby-home-picks/posts/soundbook-2026.html (짧은 주소 `/3`)
-- 4호 글(비강분무액): https://logusnaro.github.io/baby-home-picks/posts/saline-spray-2026.html (짧은 주소 `/4`)
+- 1호 글(카운터탑 6인용 식기세척기): https://logusnaro.github.io/baby-home-picks/posts/dishwasher-2026.html (짧은 주소 `/1`)
+- 2호 글(육아용 4L 이상 대용량 가습기): https://logusnaro.github.io/baby-home-picks/posts/humidifier-2026.html (짧은 주소 `/2`)
+- 3호 글(돌아기 어린이집 선물 사운드북): https://logusnaro.github.io/baby-home-picks/posts/soundbook-2026.html (짧은 주소 `/3`)
+- 4호 글(아기·성인 비강분무액(스프레이식 식염수)): https://logusnaro.github.io/baby-home-picks/posts/saline-spray-2026.html (짧은 주소 `/4`)
 - 5호 글(임산부 산전 복대): https://logusnaro.github.io/baby-home-picks/posts/maternity-belt-2026.html (짧은 주소 `/5`)
 - 6호 글(산후 복대): https://logusnaro.github.io/baby-home-picks/posts/postpartum-belt-2026.html (짧은 주소 `/6`)
 - 7호 글(산후 손목보호대): https://logusnaro.github.io/baby-home-picks/posts/wrist-brace-2026.html (짧은 주소 `/7`)
+- 8호 글(아기 헤어핀): https://logusnaro.github.io/baby-home-picks/posts/baby-hairpin-2026.html (짧은 주소 `/8`)
+- 9호 글(아기 겨울 내복): https://logusnaro.github.io/baby-home-picks/posts/winter-innerwear-2026.html (짧은 주소 `/9`)
+- 10호 글(기저귀 갈이대): https://logusnaro.github.io/baby-home-picks/posts/diaper-changer-2026.html (짧은 주소 `/10`)
+- 11호 글(아기 실내 미끄럼틀): https://logusnaro.github.io/baby-home-picks/posts/indoor-slide-2026.html (짧은 주소 `/11`)
+- 12호 글(아기 쪽쪽이(공갈젖꼭지)): https://logusnaro.github.io/baby-home-picks/posts/pacifier-2026.html (짧은 주소 `/12`)
+- 13호 글(아기 젖병 (PPSU·유리·실리콘)): https://logusnaro.github.io/baby-home-picks/posts/baby-bottle-2026.html (짧은 주소 `/13`)
+- 14호 글(아기 젖꼭지): https://logusnaro.github.io/baby-home-picks/posts/bottle-nipple-2026.html (짧은 주소 `/14`)
+- 15호 글(아기 기저귀 (장당 단가)): https://logusnaro.github.io/baby-home-picks/posts/diaper-2026.html (짧은 주소 `/15`)
+- 16호 글(비판텐 연고 & 기저귀 발진 크림 4종): https://logusnaro.github.io/baby-home-picks/posts/bepanthen-rash-cream-2026.html (짧은 주소 `/16`)
+- 17호 글(아기 물티슈): https://logusnaro.github.io/baby-home-picks/posts/baby-wipes-2026.html (짧은 주소 `/17`)
+- 18호 글(아기 세탁세제): https://logusnaro.github.io/baby-home-picks/posts/baby-detergent-2026.html (짧은 주소 `/18`)
+- 19호 글(아기 젖병세정제): https://logusnaro.github.io/baby-home-picks/posts/bottle-cleanser-2026.html (짧은 주소 `/19`)
+- 20호 글(아기 젖병소독기): https://logusnaro.github.io/baby-home-picks/posts/bottle-sterilizer-2026.html (짧은 주소 `/20`)
+- 21호 글(분유포트): https://logusnaro.github.io/baby-home-picks/posts/formula-kettle-2026.html (짧은 주소 `/21`)
+- 22호 글(분유제조기): https://logusnaro.github.io/baby-home-picks/posts/formula-maker-2026.html (짧은 주소 `/22`)
+- 23호 글(아기 비데): https://logusnaro.github.io/baby-home-picks/posts/baby-bidet-2026.html (짧은 주소 `/23`)
+- 24호 글(아기 욕조): https://logusnaro.github.io/baby-home-picks/posts/baby-bathtub-2026.html (짧은 주소 `/24`)
+- 25호 글(아기 바스&샴푸): https://logusnaro.github.io/baby-home-picks/posts/baby-wash-2026.html (짧은 주소 `/25`)
+- 26호 글(아기 로션·크림): https://logusnaro.github.io/baby-home-picks/posts/baby-lotion-2026.html (짧은 주소 `/26`)
+- 27호 글(아기 수딩젤): https://logusnaro.github.io/baby-home-picks/posts/baby-soothing-gel-2026.html (짧은 주소 `/27`)
+- 28호 글(아기 썬크림·썬쿠션): https://logusnaro.github.io/baby-home-picks/posts/baby-sunscreen-2026.html (짧은 주소 `/28`)
+- 29호 글(유아 체온계): https://logusnaro.github.io/baby-home-picks/posts/thermometer-2026.html (짧은 주소 `/29`)
+- 30호 글(아기 콧물흡입기): https://logusnaro.github.io/baby-home-picks/posts/nasal-aspirator-2026.html (짧은 주소 `/30`)
+- 31호 글(아기 전동 손톱깎이): https://logusnaro.github.io/baby-home-picks/posts/nail-trimmer-2026.html (짧은 주소 `/31`)
+- 32호 글(아기띠·힙시트): https://logusnaro.github.io/baby-home-picks/posts/baby-carrier-2026.html (짧은 주소 `/32`)
+- 33호 글(절충형·디럭스 유모차): https://logusnaro.github.io/baby-home-picks/posts/stroller-deluxe-2026.html (짧은 주소 `/33`)
+- 34호 글(휴대용 유모차(기내반입)): https://logusnaro.github.io/baby-home-picks/posts/stroller-portable-2026.html (짧은 주소 `/34`)
+- 35호 글(신생아 바구니 카시트): https://logusnaro.github.io/baby-home-picks/posts/infant-carseat-2026.html (짧은 주소 `/35`)
+- 36호 글(회전형 카시트): https://logusnaro.github.io/baby-home-picks/posts/convertible-carseat-2026.html (짧은 주소 `/36`)
+- 37호 글(아기 식탁의자(하이체어)): https://logusnaro.github.io/baby-home-picks/posts/highchair-2026.html (짧은 주소 `/37`)
+- 38호 글(역류방지쿠션): https://logusnaro.github.io/baby-home-picks/posts/reflux-pillow-2026.html (짧은 주소 `/38`)
+- 39호 글(수유쿠션): https://logusnaro.github.io/baby-home-picks/posts/nursing-pillow-2026.html (짧은 주소 `/39`)
+- 40호 글(유아 베개·방수패드): https://logusnaro.github.io/baby-home-picks/posts/baby-pillow-pad-2026.html (짧은 주소 `/40`)
+- 41호 글(아기 폴더매트): https://logusnaro.github.io/baby-home-picks/posts/playmat-2026.html (짧은 주소 `/41`)
+- 42호 글(베이비룸·아기 안전문): https://logusnaro.github.io/baby-home-picks/posts/babyroom-gate-2026.html (짧은 주소 `/42`)
+- 43호 글(아기 바운서·스윙): https://logusnaro.github.io/baby-home-picks/posts/bouncer-2026.html (짧은 주소 `/43`)
+- 44호 글(이유식 마스터기·찜기): https://logusnaro.github.io/baby-home-picks/posts/baby-food-maker-2026.html (짧은 주소 `/44`)
+- 45호 글(이유식 용기): https://logusnaro.github.io/baby-home-picks/posts/baby-food-container-2026.html (짧은 주소 `/45`)
+- 46호 글(아기 빨대컵·스파우트컵): https://logusnaro.github.io/baby-home-picks/posts/straw-cup-2026.html (짧은 주소 `/46`)
 
 ## 폴더 구조
 
 ```
-index.html                        홈 — 최신 비교 노트 카드(7호~1호) + 원칙
-posts/dishwasher-2026.html        1호 — 카운터탑 6인용 식기세척기 4종 비교 (가격 조회 2026-12-26)
-posts/humidifier-2026.html        2호 — 육아용 4L 이상 대용량 가습기 4종 비교 (가격 조회 2026-12-30)
-posts/soundbook-2026.html         3호 — 돌아기 어린이집 선물 사운드북 4종 비교 (가격 조회 2026-12-30)
-posts/saline-spray-2026.html      4호 — 아기·성인 비강분무액 4종 비교 (가격 조회 2026-12-30)
-posts/maternity-belt-2026.html    5호 — 임산부 산전 복대 4종 비교 (가격 조회 2026-12-30)
-posts/postpartum-belt-2026.html   6호 — 산후 복대 4종 비교 (가격 조회 2026-12-30)
-posts/wrist-brace-2026.html       7호 — 산후 손목보호대 4종 비교 (가격 조회 2026-12-30)
-1.html ~ 7.html                    짧은 주소 리다이렉트(/baby-home-picks/2 등, meta refresh + JS)
-1/ ~ 7/                           짧은 주소 슬래시 경로용 index.html (같은 내용)
+index.html                        홈 — 최신 비교 노트 카드(46호~1호) + 카테고리 필터 + 원칙
+posts/dishwasher-2026.html             1호 — 카운터탑 6인용 식기세척기 4종 비교 (가격 조회 2026-12-26)
+posts/humidifier-2026.html             2호 — 육아용 4L 이상 대용량 가습기 4종 비교 (가격 조회 2026-12-30)
+posts/soundbook-2026.html              3호 — 돌아기 어린이집 선물 사운드북 4종 비교 (가격 조회 2026-12-30)
+posts/saline-spray-2026.html           4호 — 아기·성인 비강분무액(스프레이식 식염수) 4종 비교 (가격 조회 2026-12-30)
+posts/maternity-belt-2026.html         5호 — 임산부 산전 복대 4종 비교 (가격 조회 2026-12-30)
+posts/postpartum-belt-2026.html        6호 — 산후 복대 4종 비교 (가격 조회 2026-12-30)
+posts/wrist-brace-2026.html            7호 — 산후 손목보호대 4종 비교 (가격 조회 2026-12-30)
+posts/baby-hairpin-2026.html           8호 — 아기 헤어핀 4종 비교 (가격 조회 2026-12-30)
+posts/winter-innerwear-2026.html       9호 — 아기 겨울 내복 4종 비교 (가격 조회 2026-12-30)
+posts/diaper-changer-2026.html         10호 — 기저귀 갈이대 4종 비교 (가격 조회 2026-12-30)
+posts/indoor-slide-2026.html           11호 — 아기 실내 미끄럼틀 4종 비교 (가격 조회 2026-12-30)
+posts/pacifier-2026.html               12호 — 아기 쪽쪽이(공갈젖꼭지) 4종 비교 (가격 조회 2026-12-30)
+posts/baby-bottle-2026.html            13호 — 아기 젖병 4종 비교 (PPSU·유리·실리콘) (가격 조회 2026-12-30)
+posts/bottle-nipple-2026.html          14호 — 아기 젖꼭지 4종 비교 (가격 조회 2026-12-30)
+posts/diaper-2026.html                 15호 — 아기 기저귀 4종 비교 (장당 단가) (가격 조회 2026-12-30)
+posts/bepanthen-rash-cream-2026.html   16호 — 비판텐 연고 & 기저귀 발진 크림 4종 (가격 조회 2026-12-30)
+posts/baby-wipes-2026.html             17호 — 아기 물티슈 4종 비교 (가격 조회 2026-12-30)
+posts/baby-detergent-2026.html         18호 — 아기 세탁세제 4종 비교 (가격 조회 2026-12-30)
+posts/bottle-cleanser-2026.html        19호 — 아기 젖병세정제 4종 비교 (가격 조회 2026-12-30)
+posts/bottle-sterilizer-2026.html      20호 — 아기 젖병소독기 4종 비교 (가격 조회 2026-12-30)
+posts/formula-kettle-2026.html         21호 — 분유포트 4종 비교 (가격 조회 2026-12-30)
+posts/formula-maker-2026.html          22호 — 분유제조기 4종 비교 (가격 조회 2026-12-30)
+posts/baby-bidet-2026.html             23호 — 아기 비데 4종 비교 (가격 조회 2026-12-30)
+posts/baby-bathtub-2026.html           24호 — 아기 욕조 4종 비교 (가격 조회 2026-12-30)
+posts/baby-wash-2026.html              25호 — 아기 바스&샴푸 4종 비교 (가격 조회 2026-12-30)
+posts/baby-lotion-2026.html            26호 — 아기 로션·크림 4종 비교 (가격 조회 2026-12-30)
+posts/baby-soothing-gel-2026.html      27호 — 아기 수딩젤 4종 비교 (가격 조회 2026-12-30)
+posts/baby-sunscreen-2026.html         28호 — 아기 썬크림·썬쿠션 4종 비교 (가격 조회 2026-12-30)
+posts/thermometer-2026.html            29호 — 유아 체온계 4종 비교 (가격 조회 2026-12-30)
+posts/nasal-aspirator-2026.html        30호 — 아기 콧물흡입기 4종 비교 (가격 조회 2026-12-30)
+posts/nail-trimmer-2026.html           31호 — 아기 전동 손톱깎이 4종 비교 (가격 조회 2026-12-30)
+posts/baby-carrier-2026.html           32호 — 아기띠·힙시트 4종 비교 (가격 조회 2026-12-30)
+posts/stroller-deluxe-2026.html        33호 — 절충형·디럭스 유모차 4종 비교 (가격 조회 2026-12-30)
+posts/stroller-portable-2026.html      34호 — 휴대용 유모차(기내반입) 4종 비교 (가격 조회 2026-12-30)
+posts/infant-carseat-2026.html         35호 — 신생아 바구니 카시트 4종 비교 (가격 조회 2026-12-30)
+posts/convertible-carseat-2026.html    36호 — 회전형 카시트 4종 비교 (가격 조회 2026-12-30)
+posts/highchair-2026.html              37호 — 아기 식탁의자(하이체어) 4종 비교 (가격 조회 2026-12-30)
+posts/reflux-pillow-2026.html          38호 — 역류방지쿠션 4종 비교 (가격 조회 2026-12-30)
+posts/nursing-pillow-2026.html         39호 — 수유쿠션 4종 비교 (가격 조회 2026-12-30)
+posts/baby-pillow-pad-2026.html        40호 — 유아 베개·방수패드 4종 비교 (가격 조회 2026-12-30)
+posts/playmat-2026.html                41호 — 아기 폴더매트 4종 비교 (가격 조회 2026-12-30)
+posts/babyroom-gate-2026.html          42호 — 베이비룸·아기 안전문 4종 비교 (가격 조회 2026-12-30)
+posts/bouncer-2026.html                43호 — 아기 바운서·스윙 4종 비교 (가격 조회 2026-12-30)
+posts/baby-food-maker-2026.html        44호 — 이유식 마스터기·찜기 4종 비교 (가격 조회 2026-12-30)
+posts/baby-food-container-2026.html    45호 — 이유식 용기 4종 비교 (가격 조회 2026-12-30)
+posts/straw-cup-2026.html              46호 — 아기 빨대컵·스파우트컵 4종 비교 (가격 조회 2026-12-30)
+1.html ~ 46.html                  짧은 주소 리다이렉트(/baby-home-picks/2 등, meta refresh + JS)
+1/ ~ 46/                          짧은 주소 슬래시 경로용 index.html (같은 내용)
 assets/style.css                  공통 스타일 (모바일 우선, v=4)
 assets/favicon.svg                파비콘
 assets/og-cover.png               OpenGraph 공유 이미지 (1200×630)
-assets/img/cover-*.jpg            홈 카드 대표 콜라주 (1200×675)
-assets/img/hm-*.jpg               가습기 실물 사진 (에어메이드·위닉스·르젠·위도어)
-assets/img/sb-*.jpg               사운드북 표지 사진 (핑크퐁 캐럴·베베핀·튤립·어스본)
-assets/img/sl-*.jpg               비강분무액 제품 사진 (페스 내추럴·FESS·코잘에스·피지오머)
-assets/img/mb-*.jpg               5호 산전 복대 제품 사진 (맘스데이·프라하우스·마미즈·베이비무브)
-assets/img/pb-*.jpg               6호 산후 복대 제품 사진 (맘바디·마더케이·아나파·프라하우스)
-assets/img/wr-*.jpg/.png          7호 손목보호대 제품 사진 (프라하우스·맘바디·말랑하니·아나파)
-robots.txt · sitemap.xml          검색엔진용
+assets/img/cover-*.jpg            홈 카드 대표 콜라주 (1200×675, 46장)
+assets/img/dw-*.jpg · hm-*.jpg · sb-*.jpg · sl-*.jpg · mb-*.jpg · pb-*.jpg · wr-*.jpg/.png   1~7호 실물 사진
+assets/img/08-*.jpg ~ 46-*.jpg    8~46호 실물 제품 사진 156장 (공식몰·제조사 공개 이미지)
+robots.txt · sitemap.xml          검색엔진용 (sitemap 47개 URL)
 .nojekyll                         Jekyll 처리 건너뛰기
 ```
 
@@ -50,9 +124,9 @@ robots.txt · sitemap.xml          검색엔진용
 4. `sitemap.xml`에 새 글 URL을 추가하고 `lastmod`를 갱신합니다.
 5. `git add . && git commit -m "post: …"` 후 `main`과 `gh-pages` 두 브랜치에 모두 푸시합니다 — 1~2분 뒤 Pages에 자동 반영됩니다.
 
-## 쿠팡 파트너스 링크 연결 방법 (2~7호)
+## 쿠팡 파트너스 링크 연결 방법 (2~46호)
 
-- 2~7호의 구매 버튼은 아직 링크가 없어 **`<button class="btn-buy is-pending" data-coupas="pending" data-model="…" disabled>`** 로 "쿠팡 최저가 보기 (링크 준비 중)" 비활성 상태입니다.
+- 2~46호의 구매 버튼은 아직 링크가 없어 **`<button class="btn-buy is-pending" data-coupas="pending" data-model="…" disabled>`** 로 "쿠팡 최저가 보기 (링크 준비 중)" 비활성 상태입니다.
 - 실제 단축 링크(`https://link.coupang.com/a/…`)를 받으면 해당 `<button>`을 아래처럼 `<a>`로 바꾸면 바로 켜집니다:
 
 ```html
@@ -66,7 +140,7 @@ robots.txt · sitemap.xml          검색엔진용
 
 - 국내 일반의약품이라 온라인 판매가 불가한 4호의 3개 모델(페스 내추럴·코잘에스·피지오머 베이비)은 **`is-offline`** 버튼("약국 판매 — 온라인 구매 불가")으로 두고, 링크를 달지 않습니다. 해외직구 FESS 하이퍼토닉만 `pending` 버튼입니다.
 
-- 5·6·7호(산전 복대·산후 복대·손목보호대)는 12개 모델 모두 `pending` 버튼이며, 링크 발급 후 위 `<a>` 형식으로 바꿉니다.
+- 5·6·7호(산전 복대·산후 복대·손목보호대)와 8~46호 156개 모델은 모두 `pending` 버튼이며, 링크 발급 후 위 `<a>` 형식으로 바꿉니다. 단, 16호의 비판텐 연고(일반의약품)는 `is-offline`("약국 판매 — 온라인 구매 불가") 버튼입니다.
 
 ## 이미지 규칙
 
@@ -77,6 +151,7 @@ robots.txt · sitemap.xml          검색엔진용
 - 5호: 맘스데이 공식 홈페이지, 프라하우스 공식몰, 마미즈 공식몰, 베이비무브 공식몰.
 - 6호: 맘바디 공식몰, 마더케이 공식몰, 아나파코리아 공식몰, 프라하우스 공식몰.
 - 7호: 프라하우스 공식몰, 맘바디 공식몰, 말랑하니 공식몰, 아나파코리아 공식몰.
+- 8~46호: 각 브랜드·제조사 공식몰/공식 판매처 공개 제품 이미지 156장(글당 4장, `08-*.jpg`~`46-*.jpg`). 출처는 각 글 사진 캡션 참고.
 - 홈 카드 커버(`cover-*.jpg`)는 위 실물 사진 4장을 1200×675로 합성한 콜라주입니다 (`cover-maternity-belt.jpg`, `cover-postpartum-belt.jpg`, `cover-wrist-brace.jpg` 포함).
 
 ## 주의
@@ -85,5 +160,5 @@ robots.txt · sitemap.xml          검색엔진용
 - 이 작업 환경에서는 `link.coupang.com`·`coupang.com` 접속·fetch를 하지 않습니다.
 - 모든 페이지에 대가성 문구를 상단·하단(글)과 하단 고정 바(전 페이지)에 표시합니다.
 - 개인정보(이메일·전화번호 등)는 이 저장소에 넣지 않습니다.
-- 4호(의약품) 글은 의학적 조언이 아니며, 약사·의사 상담 안내를 본문에 포함합니다.
+- 4호(의약품)·16호(비판텐 연고) 글은 의학적 조언이 아니며, 약사·의사 상담 안내를 본문에 포함합니다. 16호 비판텐 연고는 일반의약품이라 온라인 구매 불가 배지로 안내합니다.
 - 5·6·7호(산전 복대·산후 복대·손목보호대) 글은 의료기기·치료 표현을 쓰지 않고 보조용품임을 밝히며, 산부인과·정형외과 상담 및 진료 우선 안내를 본문에 포함합니다.
