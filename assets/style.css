@@ -89,7 +89,7 @@ a:hover { color: var(--brand-dark); }
   width: min(100% - 32px, 1040px);
   margin-inline: auto;
 }
-.wrap-narrow { width: min(100% - 24px, 860px); }
+.wrap-narrow { width: min(100% - 24px, 860px); margin-inline: auto; }
 
 /* ---------- 상단 헤더 ---------- */
 .site-header {
@@ -247,7 +247,7 @@ a:hover { color: var(--brand-dark); }
 }
 .post-card .cover {
   position: relative;
-  background: #e4f1ee;
+  background: #e3f1ec;
   min-height: 260px;
 }
 .post-card .cover img {
@@ -255,7 +255,7 @@ a:hover { color: var(--brand-dark); }
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   display: block;
 }
 .post-card .body {
@@ -566,7 +566,7 @@ a:hover { color: var(--brand-dark); }
 }
 table.compare {
   width: 100%;
-  min-width: 820px;
+  min-width: 720px;
   border-collapse: separate;
   border-spacing: 0;
   font-size: .88rem;
@@ -841,6 +841,7 @@ table.compare .no { color: #b4232a; font-weight: 800; }
 
 /* 구매 버튼 (쿠팡 파트너스 링크) */
 .btn-buy {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -857,7 +858,7 @@ table.compare .no { color: #b4232a; font-weight: 800; }
   background: var(--cta);
   border: 0;
   border-radius: 14px;
-  padding: 15px 18px;
+  padding: 15px 42px;
   box-shadow: 0 6px 16px rgba(194, 66, 26, .25);
   transition: background .15s ease, transform .15s ease, box-shadow .15s ease;
 }
@@ -868,7 +869,15 @@ table.compare .no { color: #b4232a; font-weight: 800; }
   box-shadow: 0 8px 20px rgba(194, 66, 26, .3);
 }
 .btn-buy:active { transform: translateY(0); }
-.btn-buy .arrow { font-weight: 800; }
+.btn-buy .arrow {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-weight: 800;
+  font-size: 1.15rem;
+  line-height: 1;
+}
 .btn-buy small {
   display: block;
   font-size: .72rem;
