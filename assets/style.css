@@ -1156,6 +1156,16 @@ table.compare .no { color: #b4232a; font-weight: 800; }
 .m-cozal    { --mc: #be123c; --mc-soft: #fde8ec; --mc-tint: #fef4f6; }
 .m-physiomer { --mc: #0284c7; --mc-soft: #e0f2fe; --mc-tint: #f2faff; }
 
+/* ---------- 5·6·7호 모델 테마 ---------- */
+.m-momsday    { --mc: #0e7c66; --mc-soft: #e2f3ee; --mc-tint: #f0f9f6; }
+.m-prahaus     { --mc: #b45309; --mc-soft: #fdeede; --mc-tint: #fef8f1; }
+.m-mamiz       { --mc: #1d6fd6; --mc-soft: #e7f0ff; --mc-tint: #f4f8ff; }
+.m-babymoov    { --mc: #7c3aed; --mc-soft: #efe8fd; --mc-tint: #f7f3fe; }
+.m-mombody     { --mc: #be123c; --mc-soft: #fde8ec; --mc-tint: #fef4f6; }
+.m-motherk     { --mc: #0e7c66; --mc-soft: #e2f3ee; --mc-tint: #f0f9f6; }
+.m-anafa       { --mc: #1d4ed8; --mc-soft: #e6edff; --mc-tint: #f4f7ff; }
+.m-malanghoney { --mc: #b01e6b; --mc-soft: #fbe6f1; --mc-tint: #fdf3f9; }
+
 /* 링크 준비 중(비활성) 버튼 — data-coupas="pending" */
 .btn-buy.is-pending,
 .btn-buy.is-pending:hover,
