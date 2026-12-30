@@ -54,11 +54,31 @@ GitHub Pages로 배포되며, 정적 HTML/CSS만 사용합니다(빌드 과정 �
 - 48호 글(유아 유산균): https://logusnaro.github.io/baby-home-picks/posts/probiotics-2026.html (짧은 주소 `/48`)
 - 49호 글(아기 비타민D 드롭): https://logusnaro.github.io/baby-home-picks/posts/vitamin-d-2026.html (짧은 주소 `/49`)
 - 50호 글(휴대용 기저귀가방·유모차가방): https://logusnaro.github.io/baby-home-picks/posts/diaper-bag-2026.html (짧은 주소 `/50`)
+- 51호 글(신생아 속싸개 4종 비교): https://logusnaro.github.io/baby-home-picks/posts/swaddle-2026.html (짧은 주소 `/51`)
+- 52호 글(아기 모빌 4종 비교): https://logusnaro.github.io/baby-home-picks/posts/baby-mobile-2026.html (짧은 주소 `/52`)
+- 53호 글(아기 초점책, 촉감책 4종 비교): https://logusnaro.github.io/baby-home-picks/posts/focus-touch-book-2026.html (짧은 주소 `/53`)
+- 54호 글(신생아 배냇저고리, 우주복 4종 비교): https://logusnaro.github.io/baby-home-picks/posts/baenaet-jeogori-suit-2026.html (짧은 주소 `/54`)
+- 55호 글(아기 방수요, 이불세트 4종 비교): https://logusnaro.github.io/baby-home-picks/posts/waterproof-pad-bedding-2026.html (짧은 주소 `/55`)
+- 56호 글(신생아 면봉, 손톱가위 위생세트 4종 비교): https://logusnaro.github.io/baby-home-picks/posts/cotton-swab-nailcare-2026.html (짧은 주소 `/56`)
+- 57호 글(수유등, 무드등 4종 비교): https://logusnaro.github.io/baby-home-picks/posts/nursing-lamp-2026.html (짧은 주소 `/57`)
+- 58호 글(아기 의자, 범보의자 4종 비교): https://logusnaro.github.io/baby-home-picks/posts/bumbo-chair-2026.html (짧은 주소 `/58`)
+- 59호 글(아기 점퍼루, 쏘서 4종 비교): https://logusnaro.github.io/baby-home-picks/posts/jumperoo-saucer-2026.html (짧은 주소 `/59`)
+- 60호 글(아기 치발기 4종 비교): https://logusnaro.github.io/baby-home-picks/posts/teether-2026.html (짧은 주소 `/60`)
+- 61호 글(유아 턱받이 4종 비교): https://logusnaro.github.io/baby-home-picks/posts/bib-2026.html (짧은 주소 `/61`)
+- 62호 글(이유식 식판, 스푼 세트 4종 비교): https://logusnaro.github.io/baby-home-picks/posts/weaning-tableware-2026.html (짧은 주소 `/62`)
+- 63호 글(유아 장난감 정리함, 수납장 4종 비교): https://logusnaro.github.io/baby-home-picks/posts/toy-storage-2026.html (짧은 주소 `/63`)
+- 64호 글(아기 실내복, 여름 내복 4종 비교): https://logusnaro.github.io/baby-home-picks/posts/summer-innerwear-2026.html (짧은 주소 `/64`)
+- 65호 글(백일, 돌잔치 준비 4종 비교): https://logusnaro.github.io/baby-home-picks/posts/baekil-dol-2026.html (짧은 주소 `/65`)
+- 66호 글(닭가슴살 4종 비교): https://logusnaro.github.io/baby-home-picks/posts/chicken-breast-2026.html (짧은 주소 `/66`)
+- 67호 글(프로틴, 단백질 음료 4종 비교): https://logusnaro.github.io/baby-home-picks/posts/protein-drink-2026.html (짧은 주소 `/67`)
+- 68호 글(마사지건 4종 비교): https://logusnaro.github.io/baby-home-picks/posts/massage-gun-2026.html (짧은 주소 `/68`)
+- 69호 글(rTG 오메가3 4종 비교 (부부, 임산부 겸용)): https://logusnaro.github.io/baby-home-picks/posts/rtg-omega3-2026.html (짧은 주소 `/69`)
+- 70호 글(마그네슘 4종 비교): https://logusnaro.github.io/baby-home-picks/posts/magnesium-2026.html (짧은 주소 `/70`)
 
 ## 폴더 구조
 
 ```
-index.html                        홈 — 최신 비교 노트 카드(50호~1호) + 카테고리 필터 + 원칙
+index.html                        홈 — 최신 비교 노트 카드(70호~1호) + 카테고리 필터 + 원칙
 posts/dishwasher-2026.html             1호 — 카운터탑 6인용 식기세척기 4종 비교 (가격 조회 2026-12-26)
 posts/humidifier-2026.html             2호 — 육아용 4L 이상 대용량 가습기 4종 비교 (가격 조회 2026-12-30)
 posts/soundbook-2026.html              3호 — 돌아기 어린이집 선물 사운드북 4종 비교 (가격 조회 2026-12-30)
@@ -109,29 +129,50 @@ posts/toothbrush-paste-2026.html       47호 — 아기 칫솔·유아 치약 4�
 posts/probiotics-2026.html             48호 — 유아 유산균 4종 비교 (가격 조회 2026-12-30)
 posts/vitamin-d-2026.html              49호 — 아기 비타민D 드롭 4종 비교 (가격 조회 2026-12-30)
 posts/diaper-bag-2026.html             50호 — 휴대용 기저귀가방·유모차가방 4종 비교 (가격 조회 2026-12-30)
-1.html ~ 50.html                  짧은 주소 리다이렉트(/baby-home-picks/2 등, meta refresh + JS)
-1/ ~ 50/                          짧은 주소 슬래시 경로용 index.html (같은 내용)
+posts/swaddle-2026.html                51호 — 신생아 속싸개 4종 비교 (가격 조회 2026-12-30)
+posts/baby-mobile-2026.html            52호 — 아기 모빌 4종 비교 (가격 조회 2026-12-30)
+posts/focus-touch-book-2026.html       53호 — 아기 초점책, 촉감책 4종 비교 (가격 조회 2026-12-30)
+posts/baenaet-jeogori-suit-2026.html   54호 — 신생아 배냇저고리, 우주복 4종 비교 (가격 조회 2026-12-30)
+posts/waterproof-pad-bedding-2026.html 55호 — 아기 방수요, 이불세트 4종 비교 (가격 조회 2026-12-30)
+posts/cotton-swab-nailcare-2026.html   56호 — 신생아 면봉, 손톱가위 위생세트 4종 비교 (가격 조회 2026-12-30)
+posts/nursing-lamp-2026.html           57호 — 수유등, 무드등 4종 비교 (가격 조회 2026-12-30)
+posts/bumbo-chair-2026.html            58호 — 아기 의자, 범보의자 4종 비교 (가격 조회 2026-12-30)
+posts/jumperoo-saucer-2026.html        59호 — 아기 점퍼루, 쏘서 4종 비교 (가격 조회 2026-12-30)
+posts/teether-2026.html                60호 — 아기 치발기 4종 비교 (가격 조회 2026-12-30)
+posts/bib-2026.html                    61호 — 유아 턱받이 4종 비교 (가격 조회 2026-12-30)
+posts/weaning-tableware-2026.html      62호 — 이유식 식판, 스푼 세트 4종 비교 (가격 조회 2026-12-30)
+posts/toy-storage-2026.html            63호 — 유아 장난감 정리함, 수납장 4종 비교 (가격 조회 2026-12-30)
+posts/summer-innerwear-2026.html       64호 — 아기 실내복, 여름 내복 4종 비교 (가격 조회 2026-12-30)
+posts/baekil-dol-2026.html             65호 — 백일, 돌잔치 준비 4종 비교 (가격 조회 2026-12-30)
+posts/chicken-breast-2026.html         66호 — 닭가슴살 4종 비교 (가격 조회 2026-12-30)
+posts/protein-drink-2026.html          67호 — 프로틴, 단백질 음료 4종 비교 (가격 조회 2026-12-30)
+posts/massage-gun-2026.html            68호 — 마사지건 4종 비교 (가격 조회 2026-12-30)
+posts/rtg-omega3-2026.html             69호 — rTG 오메가3 4종 비교 (부부, 임산부 겸용) (가격 조회 2026-12-30)
+posts/magnesium-2026.html              70호 — 마그네슘 4종 비교 (가격 조회 2026-12-30)
+1.html ~ 70.html                  짧은 주소 리다이렉트(/baby-home-picks/2 등, meta refresh + JS)
+1/ ~ 70/                          짧은 주소 슬래시 경로용 index.html (같은 내용)
 assets/style.css                  공통 스타일 (모바일 우선, v=4)
 assets/favicon.svg                파비콘
 assets/og-cover.png               OpenGraph 공유 이미지 (1200×630)
-assets/img/cover-*.jpg            홈 카드 대표 콜라주 (1200×675, 50장)
+assets/img/cover-*.jpg            홈 카드 대표 콜라주 (1200×675, 70장)
 assets/img/dw-*.jpg · hm-*.jpg · sb-*.jpg · sl-*.jpg · mb-*.jpg · pb-*.jpg · wr-*.jpg/.png   1~7호 실물 사진
-assets/img/08-*.jpg ~ 50-*.jpg    8~50호 실물 제품 사진 172장 (공식몰·제조사 공개 이미지)
+assets/img/08-*.jpg ~ 70-*.jpg    8~70호 실물 제품 사진 252장 (공식몰·제조사 공개 이미지)
 top-picks.html                   고단가 핵심 가전/외출템 Top 10 비교 허브 (짧은 주소 /top/)
 top/index.html                   /top/ 짧은 주소 (top-picks.html로 noindex 리다이렉트)
-feed.xml                         RSS 2.0 피드 (50편 전체, 네이버 서치어드바이저·구글 제출용)
-robots.txt · sitemap.xml          검색엔진용 (sitemap 52개 URL: 홈 + top-picks.html + 50편)
+feed.xml                         RSS 2.0 피드 (70편 전체, 네이버 서치어드바이저·구글 제출용)
+robots.txt · sitemap.xml          검색엔진용 (sitemap 72개 URL: 홈 + top-picks.html + 70편)
 .nojekyll                         Jekyll 처리 건너뛰기
 ```
 
 ## SEO 구조 (2026-12-30 업그레이드)
 
-- **홈 실시간 검색**: 카테고리 필터 위 검색창(`#search-input`)이 50개 카드의 `data-search`(제목·요약·카테고리·모델·해시태그)를 즉시 필터링합니다. 결과 개수는 `#cat-status`, 초기화 버튼은 `#search-clear`.
+- **홈 실시간 검색**: 카테고리 필터 위 검색창(`#search-input`)이 70개 카드의 `data-search`(제목·요약·카테고리·모델·해시태그)를 즉시 필터링합니다. 결과 개수는 `#cat-status`, 초기화 버튼은 `#search-clear`.
 - **Top 10 비교 허브**: `top-picks.html` (짧은 주소 `/top/`). 식기세척기(1호), 젖병소독기(20호), 분유포트(21호), 분유제조기(22호), 가습기(2호), 아기띠(32호), 절충형 유모차(33호), 휴대용 유모차(34호), 바구니 카시트(35호), 회전형 카시트(36호) 10종 카드 + 고가 아이템 3편(37·43·44호). 홈 상단 배너와 헤더 `Top 10` 메뉴로 연결됩니다.
-- **50편 구조화 데이터**: 각 글 JSON-LD `@graph`에 `BreadcrumbList` + `Article` + `FAQPage`(본문 "이건 꼭 확인하세요" 체크 카드에서 추출한 3문항)를 넣습니다.
+- **70편 구조화 데이터**: 각 글 JSON-LD `@graph`에 `BreadcrumbList` + `Article` + `FAQPage`(본문 "이건 꼭 확인하세요" 체크 카드에서 추출한 3문항)를 넣습니다.
 - **내부 링크**: 각 글 하단 `함께 비교하면 좋은 글` 섹션에 같은 카테고리·연관 품목 4편으로 가는 카드 링크가 있습니다.
+- **건강/식단 카테고리**: 66~70호 5편(닭가슴살, 프로틴/단백질 음료, 마사지건, rTG 오메가3, 마그네슘)로 홈 필터에 `건강/식단 5` 버튼을 추가했습니다.
 - **title / meta description**: 구매 의도 키워드(`2026`, `비교`, `가격`, `추천`)를 모든 글에 포함합니다.
-- **크롤링**: `sitemap.xml` 52 URL(lastmod 2026-12-30), `feed.xml` RSS 2.0 50편, `robots.txt` `Allow: /` + `Sitemap:`.
+- **크롤링**: `sitemap.xml` 72 URL(lastmod 2026-12-30), `feed.xml` RSS 2.0 70편, `robots.txt` `Allow: /` + `Sitemap:`.
 - 새 글을 추가할 때도 위 요소(FAQPage, 관련 글 카드, title/description 키워드, sitemap·feed 등록)를 함께 채웁니다. 새로 쓰는 UI·카피·메타 문구에는 중간점(U+00B7)을 쓰지 않고 쉼표(,), 슬래시(/), 밑줄(_)을 씁니다.
 
 ## 새 글 추가 방법
@@ -145,9 +186,9 @@ robots.txt · sitemap.xml          검색엔진용 (sitemap 52개 URL: 홈 + top
 4. `sitemap.xml`에 새 글 URL을 추가하고 `lastmod`를 갱신합니다.
 5. `git add . && git commit -m "post: …"` 후 `main`과 `gh-pages` 두 브랜치에 모두 푸시합니다 — 1~2분 뒤 Pages에 자동 반영됩니다.
 
-## 쿠팡 파트너스 링크 연결 방법 (2~50호)
+## 쿠팡 파트너스 링크 연결 방법 (2~70호)
 
-- 2~50호의 구매 버튼은 아직 링크가 없어 **`<button class="btn-buy is-pending" data-coupas="pending" data-model="…" disabled>`** 로 "쿠팡 최저가 보기 (링크 준비 중)" 비활성 상태입니다.
+- 2~70호의 구매 버튼은 아직 링크가 없어 **`<button class="btn-buy is-pending" data-coupas="pending" data-model="…" disabled>`** 로 "쿠팡 최저가 보기 (링크 준비 중)" 비활성 상태입니다.
 - 실제 단축 링크(`https://link.coupang.com/a/…`)를 받으면 해당 `<button>`을 아래처럼 `<a>`로 바꾸면 바로 켜집니다:
 
 ```html
@@ -161,7 +202,7 @@ robots.txt · sitemap.xml          검색엔진용 (sitemap 52개 URL: 홈 + top
 
 - 국내 일반의약품이라 온라인 판매가 불가한 4호의 3개 모델(페스 내추럴·코잘에스·피지오머 베이비)은 **`is-offline`** 버튼("약국 판매 — 온라인 구매 불가")으로 두고, 링크를 달지 않습니다. 해외직구 FESS 하이퍼토닉만 `pending` 버튼입니다.
 
-- 5·6·7호(산전 복대·산후 복대·손목보호대)와 8~50호 172개 모델은 모두 `pending` 버튼이며, 링크 발급 후 위 `<a>` 형식으로 바꿉니다. 단, 16호의 비판텐 연고(일반의약품)는 `is-offline`("약국 판매 — 온라인 구매 불가") 버튼입니다.
+- 5·6·7호(산전 복대·산후 복대·손목보호대)와 8~70호 252개 모델은 모두 `pending` 버튼이며, 링크 발급 후 위 `<a>` 형식으로 바꿉니다. 단, 16호의 비판텐 연고(일반의약품)는 `is-offline`("약국 판매 — 온라인 구매 불가") 버튼입니다.
 - 47호 ①·③(조르단·마더케이)은 칫솔+치약 합산 링크 1곳이라 모델당 버튼 1개로 합쳐 두었습니다.
 
 ## 이미지 규칙
@@ -174,6 +215,7 @@ robots.txt · sitemap.xml          검색엔진용 (sitemap 52개 URL: 홈 + top
 - 6호: 맘바디 공식몰, 마더케이 공식몰, 아나파코리아 공식몰, 프라하우스 공식몰.
 - 7호: 프라하우스 공식몰, 맘바디 공식몰, 말랑하니 공식몰, 아나파코리아 공식몰.
 - 8~50호: 각 브랜드·제조사 공식몰/공식 판매처 공개 제품 이미지 172장(글당 4장, `08-*.jpg`~`50-*.jpg`). 출처는 각 글 사진 캡션 참고.
+- 51~70호: 각 브랜드 공식몰/공식 판매처 공개 이미지 80장(글당 4장). 51~65호는 `sw-`, `mb-`, `bk-`, `cl-`, `bd-`, `hy-`, `lp-`, `bc-`, `jp-`, `tt-`, `bb-`, `wt-`, `ts-`, `si-` 접두사, 66~70호는 `66-`~`70-` 접두사입니다. 출처는 각 글 사진 캡션 참고.
 - 47~50호: 조르단 코리아·29CM 오랄비 브랜드관·마더케이몰·몽디에스·마마망·종근당건강몰·드시모네몰·듀오락몰·닥터에디션·노르디코·뚜아모아·마롤로뜨·마미고 공개 이미지(글당 4장). 48호 드시모네 이미지는 1200×1200 RGB 최적화 PNG(442KB)로 경량화했습니다.
 - 홈 카드 커버(`cover-*.jpg`)는 위 실물 사진 4장을 1200×675로 합성한 콜라주입니다 (`cover-maternity-belt.jpg`, `cover-postpartum-belt.jpg`, `cover-wrist-brace.jpg` 포함).
 
@@ -185,4 +227,5 @@ robots.txt · sitemap.xml          검색엔진용 (sitemap 52개 URL: 홈 + top
 - 개인정보(이메일·전화번호 등)는 이 저장소에 넣지 않습니다.
 - 4호(의약품)·16호(비판텐 연고) 글은 의학적 조언이 아니며, 약사·의사 상담 안내를 본문에 포함합니다. 16호 비판텐 연고는 일반의약품이라 온라인 구매 불가 배지로 안내합니다.
 - 48호(유아 유산균)·49호(아기 비타민D 드롭)는 건강기능식품이며 질병의 예방·치료를 위한 의약품이 아니라는 안내와 소아청소년과 상담 권고를 본문 상단·확인 항목에 포함합니다.
+- 69호(rTG 오메가3)·70호(마그네슘)는 건강기능식품이며 질병의 예방이나 치료를 위한 의약품이 아니라는 안내와 임산부·수유부·약 복용자 상담 문구를 본문과 확인 항목에 포함합니다. 68호(마사지건)는 의료기기가 아닌 일반 생활 용품이라는 안내를, 58~60호(범보의자·점퍼루/쏘서·치발기)는 사용 시기·사용 시간·보호자 감독 등 안전 주의사항을 본문에 포함합니다.
 - 5·6·7호(산전 복대·산후 복대·손목보호대) 글은 의료기기·치료 표현을 쓰지 않고 보조용품임을 밝히며, 산부인과·정형외과 상담 및 진료 우선 안내를 본문에 포함합니다.
