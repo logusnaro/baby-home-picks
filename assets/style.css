@@ -1417,7 +1417,7 @@ table.compare .no { color: #b4232a; font-weight: 800; }
 .top-thumb img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   display: block;
 }
 .top-body {
