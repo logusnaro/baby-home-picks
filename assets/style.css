@@ -723,6 +723,47 @@ table.compare .no { color: #b4232a; font-weight: 800; }
   .model-body { padding: 16px 16px 20px; }
 }
 
+/* 실물 제품 사진 + 가격 박스 */
+.model-top {
+  display: grid;
+  grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+  gap: 12px 18px;
+  align-items: stretch;
+  margin: 0 0 14px;
+}
+.model-top .price-box { margin: 0; }
+.model-photo {
+  margin: 0;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 10px 10px 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 6px;
+}
+.model-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 8px;
+}
+.model-photo figcaption {
+  font-size: .68rem;
+  line-height: 1.45;
+  color: var(--muted);
+  text-align: center;
+  word-break: keep-all;
+}
+@media (max-width: 620px) {
+  .model-top { grid-template-columns: 1fr; }
+  .model-photo { width: 100%; max-width: 300px; margin: 0 auto; }
+}
+
 .price-box {
   display: flex;
   flex-wrap: wrap;
