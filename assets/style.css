@@ -1215,3 +1215,285 @@ table.compare .no { color: #b4232a; font-weight: 800; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+/* ---------- SEO 업그레이드 (2026-12-30): 홈 검색, Top 10 허브, 함께 보면 좋은 글 ---------- */
+.search-box {
+  display: flex;
+  gap: 8px;
+  margin: 0 0 10px;
+}
+.search-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  font: inherit;
+  font-size: .95rem;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  padding: 12px 14px;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.search-input:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px rgba(20, 92, 82, .12);
+}
+.search-input::placeholder { color: #9aa3af; }
+.search-clear {
+  flex: 0 0 auto;
+  font: inherit;
+  font-size: .85rem;
+  font-weight: 700;
+  color: var(--brand-dark);
+  background: var(--brand-soft);
+  border: 1px solid #cfe0db;
+  border-radius: 12px;
+  padding: 0 14px;
+  cursor: pointer;
+}
+.search-clear:hover { background: #d6ebe7; }
+.search-hint {
+  margin: 0 4px 12px;
+  font-size: .8rem;
+  color: var(--muted);
+}
+.search-empty {
+  margin: 14px 4px;
+  padding: 14px 16px;
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius-sm);
+  color: var(--ink-soft);
+  font-size: .92rem;
+  background: var(--surface-soft);
+}
+
+/* 홈 상단 Top 10 허브 배너 */
+.hub-banner { padding: 2px 0 20px; }
+.hub-banner-link {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-decoration: none;
+  color: #fff;
+  background: linear-gradient(135deg, #145c52 0%, #0e463f 100%);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  box-shadow: var(--shadow-sm);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.hub-banner-link:hover {
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 2px 4px rgba(31, 42, 55, .06), 0 16px 34px rgba(14, 70, 63, .18);
+}
+.hub-banner-kicker {
+  align-self: flex-start;
+  font-size: .74rem;
+  font-weight: 700;
+  letter-spacing: .01em;
+  color: #d8f0eb;
+  background: rgba(255, 255, 255, .14);
+  border-radius: 999px;
+  padding: 3px 10px;
+}
+.hub-banner-title {
+  font-size: clamp(1.1rem, 2.8vw, 1.35rem);
+  font-weight: 800;
+  letter-spacing: -.02em;
+  line-height: 1.35;
+}
+.hub-banner-desc {
+  font-size: .9rem;
+  line-height: 1.55;
+  color: #d7ebe7;
+}
+.hub-banner-more {
+  margin-top: 4px;
+  font-size: .92rem;
+  font-weight: 800;
+  color: #fff;
+}
+
+/* 글 하단: 함께 비교하면 좋은 글 */
+.related-posts {
+  margin: 34px 0 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.article .related-posts h2 {
+  margin: 0 0 4px;
+  font-size: clamp(1.12rem, 2.8vw, 1.3rem);
+}
+.related-lead {
+  margin: 0 0 14px;
+  font-size: .86rem;
+  color: var(--muted);
+}
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.related-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 8px;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.related-card:hover {
+  color: inherit;
+  border-color: #cfe0db;
+  box-shadow: var(--shadow-sm);
+}
+.related-thumb {
+  display: block;
+  flex: 0 0 86px;
+  width: 86px;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #e3f1ec;
+}
+.related-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.related-body {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.related-badge {
+  align-self: flex-start;
+  font-size: .7rem;
+  font-weight: 700;
+  color: var(--brand-dark);
+  background: var(--brand-soft);
+  border-radius: 999px;
+  padding: 1px 8px;
+  white-space: nowrap;
+}
+.related-title {
+  font-size: .86rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--ink);
+}
+@media (max-width: 560px) {
+  .related-grid { grid-template-columns: 1fr; }
+}
+
+/* Top 10 비교 허브 */
+.top-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+.top-card {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.3fr);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+.top-thumb {
+  display: block;
+  background: #e3f1ec;
+  min-height: 190px;
+}
+.top-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.top-body {
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.top-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.top-rank {
+  font-size: .74rem;
+  font-weight: 800;
+  color: #fff;
+  background: var(--brand);
+  border-radius: 999px;
+  padding: 2px 10px;
+  white-space: nowrap;
+}
+.post-badge {
+  font-size: .74rem;
+  font-weight: 700;
+  color: var(--brand-dark);
+  background: var(--brand-soft);
+  border: 1px solid #cfe6e1;
+  border-radius: 999px;
+  padding: 2px 10px;
+  white-space: nowrap;
+}
+.article .top-body h3 {
+  margin: 0;
+  font-size: clamp(1.08rem, 2.4vw, 1.25rem);
+  line-height: 1.35;
+}
+.top-body h3 a { color: var(--ink); text-decoration: none; }
+.top-body h3 a:hover { color: var(--brand-dark); text-decoration: underline; }
+.top-price {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.top-price strong {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--cta-dark);
+}
+.top-price small {
+  font-size: .78rem;
+  color: var(--muted);
+}
+.top-why {
+  margin: 0 !important;
+  font-size: .9rem;
+  color: var(--ink-soft);
+}
+.top-criteria {
+  margin: 0;
+  padding: 0 0 0 18px;
+  font-size: .86rem;
+  color: var(--ink-soft);
+}
+.top-criteria li { margin: 2px 0; }
+.top-more {
+  margin-top: 2px;
+  font-size: .9rem;
+  font-weight: 800;
+  text-decoration: none;
+  color: var(--brand);
+}
+.top-more:hover { color: var(--brand-dark); text-decoration: underline; }
+@media (max-width: 680px) {
+  .top-card { grid-template-columns: 1fr; }
+  .top-thumb { min-height: 0; aspect-ratio: 16 / 9; }
+}

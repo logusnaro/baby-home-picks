@@ -117,9 +117,22 @@ assets/og-cover.png               OpenGraph 공유 이미지 (1200×630)
 assets/img/cover-*.jpg            홈 카드 대표 콜라주 (1200×675, 50장)
 assets/img/dw-*.jpg · hm-*.jpg · sb-*.jpg · sl-*.jpg · mb-*.jpg · pb-*.jpg · wr-*.jpg/.png   1~7호 실물 사진
 assets/img/08-*.jpg ~ 50-*.jpg    8~50호 실물 제품 사진 172장 (공식몰·제조사 공개 이미지)
-robots.txt · sitemap.xml          검색엔진용 (sitemap 51개 URL)
+top-picks.html                   고단가 핵심 가전/외출템 Top 10 비교 허브 (짧은 주소 /top/)
+top/index.html                   /top/ 짧은 주소 (top-picks.html로 noindex 리다이렉트)
+feed.xml                         RSS 2.0 피드 (50편 전체, 네이버 서치어드바이저·구글 제출용)
+robots.txt · sitemap.xml          검색엔진용 (sitemap 52개 URL: 홈 + top-picks.html + 50편)
 .nojekyll                         Jekyll 처리 건너뛰기
 ```
+
+## SEO 구조 (2026-12-30 업그레이드)
+
+- **홈 실시간 검색**: 카테고리 필터 위 검색창(`#search-input`)이 50개 카드의 `data-search`(제목·요약·카테고리·모델·해시태그)를 즉시 필터링합니다. 결과 개수는 `#cat-status`, 초기화 버튼은 `#search-clear`.
+- **Top 10 비교 허브**: `top-picks.html` (짧은 주소 `/top/`). 식기세척기(1호), 젖병소독기(20호), 분유포트(21호), 분유제조기(22호), 가습기(2호), 아기띠(32호), 절충형 유모차(33호), 휴대용 유모차(34호), 바구니 카시트(35호), 회전형 카시트(36호) 10종 카드 + 고가 아이템 3편(37·43·44호). 홈 상단 배너와 헤더 `Top 10` 메뉴로 연결됩니다.
+- **50편 구조화 데이터**: 각 글 JSON-LD `@graph`에 `BreadcrumbList` + `Article` + `FAQPage`(본문 "이건 꼭 확인하세요" 체크 카드에서 추출한 3문항)를 넣습니다.
+- **내부 링크**: 각 글 하단 `함께 비교하면 좋은 글` 섹션에 같은 카테고리·연관 품목 4편으로 가는 카드 링크가 있습니다.
+- **title / meta description**: 구매 의도 키워드(`2026`, `비교`, `가격`, `추천`)를 모든 글에 포함합니다.
+- **크롤링**: `sitemap.xml` 52 URL(lastmod 2026-12-30), `feed.xml` RSS 2.0 50편, `robots.txt` `Allow: /` + `Sitemap:`.
+- 새 글을 추가할 때도 위 요소(FAQPage, 관련 글 카드, title/description 키워드, sitemap·feed 등록)를 함께 채웁니다. 새로 쓰는 UI·카피·메타 문구에는 중간점(U+00B7)을 쓰지 않고 쉼표(,), 슬래시(/), 밑줄(_)을 씁니다.
 
 ## 새 글 추가 방법
 

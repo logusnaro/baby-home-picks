@@ -12,7 +12,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="assets/style.css?v=4">
+  <link rel="stylesheet" href="assets/style.css?v=5">
   <style>
     .cat-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 2px 0 8px; }
     .cat-btn { font: inherit; font-size: .86rem; font-weight: 700; color: var(--ink-soft); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; cursor: pointer; transition: background .15s ease, color .15s ease, border-color .15s ease; }
@@ -375,6 +375,7 @@
         </span>
       </a>
       <nav class="header-nav" aria-label="주요 메뉴">
+        <a href="top-picks.html">Top 10</a>
         <a href="#notes">비교 노트</a>
         <a href="#principles">원칙</a>
       </nav>
@@ -395,6 +396,18 @@
       </div>
     </section>
 
+    <!-- SEO 업그레이드: 고단가 Top 10 비교 허브 배너 -->
+    <section class="hub-banner" aria-labelledby="hub-banner-title">
+      <div class="wrap">
+        <a class="hub-banner-link" href="top-picks.html">
+          <span class="hub-banner-kicker">고단가 핵심 가전/외출템 Top 10</span>
+          <strong class="hub-banner-title" id="hub-banner-title">고단가 핵심 가전/외출템 Top 10 비교 허브</strong>
+          <span class="hub-banner-desc">식기세척기, 젖병소독기, 분유포트, 분유제조기, 가습기, 아기띠, 유모차, 카시트까지 10종의 가격대와 핵심 선택 기준을 한눈에 비교합니다.</span>
+          <span class="hub-banner-more">Top 10 비교 허브 보기 →</span>
+        </a>
+      </div>
+    </section>
+
     <section class="section" id="notes" aria-labelledby="notes-title">
       <div class="wrap">
         <div class="section-head">
@@ -402,6 +415,14 @@
           <p class="hint">새 글이 올라오면 이곳 맨 위에 추가됩니다 · 1호~50호</p>
         </div>
 
+        <!-- SEO 업그레이드: 실시간 검색창 -->
+        <div class="search-box" role="search">
+          <input type="search" id="search-input" class="search-input" placeholder="모델명, 브랜드, 품목 검색..." aria-label="비교 노트 검색" autocomplete="off" enterkeyhint="search">
+          <button type="button" id="search-clear" class="search-clear" aria-label="검색어 초기화" hidden>초기화</button>
+        </div>
+        <p class="search-hint" id="search-hint">예: 식기세척기, 젖병, 유모차, 카시트, 비타민D, 물티슈</p>
+
+        <p class="search-empty" id="search-empty" hidden>검색 결과가 없습니다. 다른 키워드로 검색해 보세요.</p>
         <div class="cat-filter" role="group" aria-label="카테고리 필터">
           <button type="button" class="cat-btn is-active" data-cat="all" data-label="전체" aria-pressed="true">전체 50</button>
           <button type="button" class="cat-btn" data-cat="birth" data-label="출산·산모" aria-pressed="false">출산·산모 3</button>
@@ -413,7 +434,7 @@
         <p class="cat-status" id="cat-status" aria-live="polite">전체 50편</p>
 
         <!-- 글 카드 50 — 50호 · 기저귀가방 -->
-        <a class="post-card" href="posts/diaper-bag-2026.html" data-cat="outdoor">
+        <a class="post-card" data-search="50호, 기저귀가방 기저귀가방 외출, 안전 휴대용 기저귀가방, 유모차가방 4종 비교 방수코팅, d고리, 보냉백 옵션, 교환 매트 — 18,800원부터 99,000원까지 공개가 비교. 노르디코 로로 뚜아모아 두리클래식백 마롤로뜨 마실백 베이비멜 테디 컨버터블 기저귀가방 휴대용기저귀가방 유모차가방 기저귀백팩 노르디코 뚜아모아 마롤로뜨 베이비멜 캔버스기저귀가방 출산준비물 육아용품" href="posts/diaper-bag-2026.html" data-cat="outdoor">
           <div class="cover">
             <img src="assets/img/cover-diaperbag.jpg?v=1" alt="휴대용 기저귀가방·유모차가방 4종 실물 제품 사진 비교 — 노르디코 로로, 뚜아모아 두리클래식백, 마롤로뜨 마실백, 베이비멜 테디 컨버터블" width="1200" height="675" loading="eager">
           </div>
@@ -436,7 +457,7 @@
         </a>
 
         <!-- 글 카드 49 — 49호 · 아기 비타민D -->
-        <a class="post-card" href="posts/vitamin-d-2026.html" data-cat="feeding" style="margin-top:22px">
+        <a class="post-card" data-search="49호, 아기 비타민d 아기 비타민d 수유, 이유식 아기 비타민d 드롭 4종 비교 1방울 400iu부터 6방울 400iu까지 — 오일 베이스, 유산균 겸용, 1일 단가 비교. 써니디 드롭스 바이오가이아 이지 드롭 듀오락 듀오 디 드롭스 닥터에디션 바이오 d 아기비타민d 신생아비타민d 비타민d드롭 써니디드롭스 바이오가이아 듀오락 닥터에디션 400iu 육아용품 출산준비물" href="posts/vitamin-d-2026.html" data-cat="feeding" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-vitamind.jpg?v=1" alt="아기 비타민D 드롭 4종 실물 제품 사진 비교 — 써니디 드롭스, 바이오가이아 이지 드롭, 듀오락 듀오 디 드롭스, 닥터에디션 바이오 D" width="1200" height="675" loading="lazy">
           </div>
@@ -459,7 +480,7 @@
         </a>
 
         <!-- 글 카드 48 — 48호 · 유아 유산균 -->
-        <a class="post-card" href="posts/probiotics-2026.html" data-cat="feeding" style="margin-top:22px">
+        <a class="post-card" data-search="48호, 유아 유산균 유아 유산균 수유, 이유식 유아 유산균 4종 비교 드롭 5방울 1억 cfu vs 분말 20억~100억 — 비타민d 포함 여부, 1일 단가 763원~1,600원 비교. 바이오가이아 락토핏 베베 드시모네 스텝2 듀오락 베이비 유아유산균 아기유산균 프로바이오틱스 바이오가이아 락토핏베베 드시모네 듀오락베이비 보장균수 비타민d 육아용품 출산준비물" href="posts/probiotics-2026.html" data-cat="feeding" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-probiotics.jpg?v=1" alt="유아 유산균 4종 실물 제품 사진 비교 — 바이오가이아, 락토핏 베베, 드시모네 스텝2, 듀오락 베이비" width="1200" height="675" loading="lazy">
           </div>
@@ -482,7 +503,7 @@
         </a>
 
         <!-- 글 카드 47 — 47호 · 아기 칫솔·유아 치약 -->
-        <a class="post-card" href="posts/toothbrush-paste-2026.html" data-cat="hygiene" style="margin-top:22px">
+        <a class="post-card" data-search="47호, 아기 칫솔, 유아 치약 아기 칫솔, 유아 치약 위생, 스킨케어 아기 칫솔, 유아 치약 4종 비교 0~2세 첫 칫솔 3,900원부터 1+1 무불소 치약 14,800원까지 — 단계, 불소 500ppm, 칫솔모, 가격 비교. 조르단 스텝1 오랄비 스테이지스 마더케이 0.5단계 몽디에스 무불소 아기칫솔 유아치약 첫칫솔 조르단 조르단스텝1 오랄비스테이지스 마더케이 몽디에스 무불소치약 저불소치약 아기양치 육아용품 출산준비물" href="posts/toothbrush-paste-2026.html" data-cat="hygiene" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-toothbrush.jpg?v=1" alt="아기 칫솔·유아 치약 4종 실물 제품 사진 비교 — 조르단 스텝1, 오랄비 스테이지스, 마더케이 0.5단계, 몽디에스 무불소" width="1200" height="675" loading="lazy">
           </div>
@@ -505,7 +526,7 @@
         </a>
 
         <!-- 글 카드 46 — 46호 · 아기 빨대컵·스파우트컵 -->
-        <a class="post-card" href="posts/straw-cup-2026.html" data-cat="feeding" style="margin-top:22px">
+        <a class="post-card" data-search="46호, 아기 빨대컵, 스파우트컵 아기 빨대컵, 스파우트컵 수유, 이유식 아기 빨대컵, 스파우트컵 4종 비교 6개월 추빨대 ppsu부터 7개월 95g 경량, 270ml 원터치까지 — 추빨대, 소재, 용량, 세척, 시작 개월, 2026-12-30 공개가 비교. 그로미미 ppsu 200ml 비박스 240ml 모윰 260도 ppsu 270ml 릿첼 aq 200 아기빨대컵 빨대컵추천 빨대컵비교 추빨대컵 그로미미 그로미미빨대컵 비박스 bbox 모윰 모윰빨대컵 릿첼 릿첼aq ppsu빨대컵 6개월아기 이유식준비물 육아용품" href="posts/straw-cup-2026.html" data-cat="feeding" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-straw-cup.jpg?v=1" alt="아기 빨대컵·스파우트컵 4종 실물 제품 사진 비교 — 그로미미 PPSU 200ml, 비박스 240ml, 모윰 260도 PPSU 270ml, 릿첼 AQ 200" width="1200" height="675" loading="lazy">
           </div>
@@ -528,7 +549,7 @@
         </a>
 
         <!-- 글 카드 45 — 45호 · 이유식 용기 -->
-        <a class="post-card" href="posts/baby-food-container-2026.html" data-cat="feeding" style="margin-top:22px">
+        <a class="post-card" data-search="45호, 이유식 용기 이유식 용기 수유, 이유식 이유식 용기 4종 비교 유리 270ml 눈금 6조부터 20ml 실리콘 큐브 36구까지 — 재질, 눈금, 전자레인지/열탕/식세기, 개당 단가, 2026-12-30 공개가 비교. 글라스락 베이비 270ml 락앤락 티니핑 260ml 베베락 엘파 pp 240ml 모윰 실리콘 큐브 20ml 이유식용기 이유식용기추천 이유식용기비교 이유식보관용기 글라스락베이비 락앤락 티니핑 베베락 엘파 모윰 이유식큐브 실리콘큐브 초기이유식 이유식준비물 육아용품" href="posts/baby-food-container-2026.html" data-cat="feeding" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-baby-food-container.jpg?v=1" alt="이유식 용기 4종 실물 제품 사진 비교 — 글라스락 베이비 270ml, 락앤락 티니핑 260ml, 베베락 엘파 PP 240ml, 모윰 실리콘 큐브 20ml" width="1200" height="675" loading="lazy">
           </div>
@@ -551,7 +572,7 @@
         </a>
 
         <!-- 글 카드 44 — 44호 · 이유식 마스터기·찜기 -->
-        <a class="post-card" href="posts/baby-food-maker-2026.html" data-cat="feeding" style="margin-top:22px">
+        <a class="post-card" data-search="44호, 이유식 마스터기, 찜기 이유식 마스터기, 찜기 수유, 이유식 이유식 마스터기, 찜기 4종 비교 2단 찜 1,500ml 분리형부터 같은 용기 자동 분쇄, 유리 볼, 용기 뒤집기까지 — 방식, 용량, 세척, 해동/데우기, 2026-12-30 공개가 한 표에. 베이비무브 쿡마스터 플러스 베이비브레짜 원스텝 베아바 베이비쿡 네오 필립스 아벤트 scf883 이유식마스터기 이유식마스터기추천 이유식찜기 이유식준비물 베이비무브 쿡마스터플러스 베이비브레짜 원스텝푸드메이커 베아바 베이비쿡네오 필립스아벤트 이유식만들기 초기이유식 육아용품" href="posts/baby-food-maker-2026.html" data-cat="feeding" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-baby-food-maker.jpg?v=1" alt="이유식 마스터기·찜기 4종 실물 제품 사진 비교 — 베이비무브 쿡마스터 플러스, 베이비브레짜 원스텝, 베아바 베이비쿡 네오, 필립스 아벤트 SCF883" width="1200" height="675" loading="lazy">
           </div>
@@ -574,7 +595,7 @@
         </a>
 
         <!-- 글 카드 43 — 43호 · 아기 바운서 -->
-        <a class="post-card" href="posts/bouncer-2026.html" data-cat="growth" style="margin-top:22px">
+        <a class="post-card" data-search="43호, 아기 바운서 아기 바운서 침구, 발육 아기 바운서, 스윙 4종 비교 수동 2종, 전동 1종, 3in1 1종 — 최대 하중 11.3~59kg, 각도, 세탁, 무게, 리콜 이력까지, 2026-12-30 공개가 비교. 베이비뵨 블리스 뉴나 리프 그로우 포맘스 마마루 타이니러브 코지라커 아기바운서 아기스윙 바운서추천 베이비뵨 바운서블리스 뉴나 리프그로우 포맘스 마마루 타이니러브 코지라커 전동바운서 신생아준비물 육아용품 아기바운서비교" href="posts/bouncer-2026.html" data-cat="growth" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-bouncer.jpg?v=1" alt="아기 바운서·스윙 4종 실물 제품 사진 비교 — 베이비뵨 블리스, 뉴나 리프 그로우, 포맘스 마마루, 타이니러브 코지라커" width="1200" height="675" loading="lazy">
           </div>
@@ -597,7 +618,7 @@
         </a>
 
         <!-- 글 카드 42 — 42호 · 베이비룸·안전문 -->
-        <a class="post-card" href="posts/babyroom-gate-2026.html" data-cat="outdoor" style="margin-top:22px">
+        <a class="post-card" data-search="42호, 베이비룸, 안전문 베이비룸, 안전문 외출, 안전 베이비룸, 아기 안전문 4종 비교 압착식 무타공 안전문부터 높이 68cm 베이비룸까지 — 설치 폭, 높이, 잠금장치, 확장 총액, 2026-12-30 공개가 비교. 아가드 이지슬라이드 아이팜 버치 10p 꿈비 하이가드 알집 베이비룸 베이비룸 아기안전문 안전문추천 베이비룸추천 아가드 이지슬라이드 아이팜 버치베이비룸 꿈비 하이가드베이비룸 알집베이비룸 무타공안전문 아기울타리 육아용품 신생아준비물" href="posts/babyroom-gate-2026.html" data-cat="outdoor" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-babyroom.jpg?v=1" alt="베이비룸·아기 안전문 4종 실물 제품 사진 비교 — 아가드 이지슬라이드, 아이팜 버치 10P, 꿈비 하이가드, 알집 베이비룸" width="1200" height="675" loading="lazy">
           </div>
@@ -620,7 +641,7 @@
         </a>
 
         <!-- 글 카드 41 — 41호 · 아기 폴더매트 -->
-        <a class="post-card" href="posts/playmat-2026.html" data-cat="growth" style="margin-top:22px">
+        <a class="post-card" data-search="41호, 아기 폴더매트 아기 폴더매트 침구, 발육 아기 폴더매트 4종 비교 소비자원 시험에서 층간소음 저감은 8종이 비슷 — 겉감 미끄럼, 찢어짐, 틈새, ㎡당 가격, 2026-12-30 공개가까지 한 표에. 알집 더블제로 크림하우스 프리2 꿈비 리코코 원피스 디자인스킨 클린핏 아기폴더매트 층간소음매트 아기거실매트 폴더매트추천 알집매트 알집더블제로매트 크림하우스 프리2폴더매트 꿈비 리코코 원피스매트 디자인스킨 클린핏 유아매트 아기매트비교 육아용품" href="posts/playmat-2026.html" data-cat="growth" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-playmat.jpg?v=1" alt="아기 폴더매트 4종 실물 제품 사진 비교 — 알집 더블제로, 크림하우스 프리2, 꿈비 리코코 원피스, 디자인스킨 클린핏" width="1200" height="675" loading="lazy">
           </div>
@@ -643,7 +664,7 @@
         </a>
 
         <!-- 글 카드 40 — 40호 · 유아 베개·방수패드 -->
-        <a class="post-card" href="posts/baby-pillow-pad-2026.html" data-cat="growth" style="margin-top:22px">
+        <a class="post-card" data-search="40호, 유아 베개, 방수패드 유아 베개, 방수패드 침구, 발육 유아 베개, 방수패드 4종 비교 두상 베개 2종 vs 방수패드 2종 — 통기, 세탁, 건조기, kc 인증, 9,900원~45,700원 공개가 비교. 지오필로우 말랑하니 두상베개 베베데코 방수패드 말랑하니 방수패드 아기두상베개 유아베개 짱구베개 신생아베개 지오필로우 말랑하니두상베개 아기방수패드 방수요 베베데코 말랑하니 육아용품 출산준비물 육아템" href="posts/baby-pillow-pad-2026.html" data-cat="growth" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-pillowpad.jpg?v=1" alt="유아 베개·방수패드 4종 실물 제품 사진 비교 — 지오필로우, 말랑하니 두상베개, 베베데코 방수패드, 말랑하니 방수패드" width="1200" height="675" loading="lazy">
           </div>
@@ -666,7 +687,7 @@
         </a>
 
         <!-- 글 카드 39 — 39호 · 수유쿠션 -->
-        <a class="post-card" href="posts/nursing-pillow-2026.html" data-cat="growth" style="margin-top:22px">
+        <a class="post-card" data-search="39호, 수유쿠션 수유쿠션 침구, 발육 수유쿠션 4종 비교 d형 고정 벨트부터 높이 13/15cm 선택형까지 — 높이, 단단함, 커버 세탁, kc, 2026-12-30 공개가 비교. 마이브레스트프렌드 엘라바 듀얼 마더스베이비 와플 베이비스텔라 수유쿠션 수유쿠션추천 d형수유쿠션 마이브레스트프렌드 엘라바수유쿠션 마더스베이비 베이비스텔라 수유용품 출산준비물 육아용품 육아템 모유수유 분유수유" href="posts/nursing-pillow-2026.html" data-cat="growth" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-nursing.jpg?v=1" alt="수유쿠션 4종 실물 제품 사진 비교 — 마이브레스트프렌드, 엘라바 듀얼, 마더스베이비 와플, 베이비스텔라" width="1200" height="675" loading="lazy">
           </div>
@@ -689,7 +710,7 @@
         </a>
 
         <!-- 글 카드 38 — 38호 · 역류방지쿠션 -->
-        <a class="post-card" href="posts/reflux-pillow-2026.html" data-cat="growth" style="margin-top:22px">
+        <a class="post-card" data-search="38호, 역류방지쿠션 역류방지쿠션 침구, 발육 역류방지쿠션 4종 비교 9.8도 완만부터 각도조절 10°/23도까지 — 경사 각도, 커버 세탁, 모로밴드, kc 인증, 2026-12-30 공개가 비교. 로토토베베 엘라바 에어폼 제이앤제나 머미쿨쿨베드 역류방지쿠션 역방쿠 신생아역류방지쿠션 로토토베베 엘라바에어폼 제이앤제나 머미쿨쿨 머미쿨쿨베드 신생아용품 출산준비물 육아용품 육아템 아기수면 역류방지쿠션각도" href="posts/reflux-pillow-2026.html" data-cat="growth" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-reflux.jpg?v=1" alt="역류방지쿠션 4종 실물 제품 사진 비교 — 로토토베베, 엘라바 에어폼, 제이앤제나, 머미쿨쿨베드" width="1200" height="675" loading="lazy">
           </div>
@@ -712,7 +733,7 @@
         </a>
 
         <!-- 글 카드 37 — 37호 · 아기 식탁의자(하이체어) -->
-        <a class="post-card" href="posts/highchair-2026.html" data-cat="feeding" style="margin-top:22px">
+        <a class="post-card" data-search="37호, 아기 식탁의자(하이체어) 아기 식탁의자(하이체어) 수유, 이유식 아기 식탁의자(하이체어) 4종 비교 3만 원대 이케아부터 43만 원 스토케까지 — 성장형 14단계 높이 조절, 내하중 15~136kg, 베이비 세트, 트레이 포함 총액을 한 표에. 스토케 트립트랩 부가부 지라프 이케아 안틸로프 야마토야 아펠 소르베 하이체어 아기식탁의자 이유식의자 스토케트립트랩 부가부지라프 이케아안틸로프 야마토야아펠소르베 성장형하이체어 아기식탁의자추천 출산준비물 육아용품 이유식준비" href="posts/highchair-2026.html" data-cat="feeding" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-highchair.jpg?v=1" alt="아기 식탁의자 4종 실물 제품 사진 비교 — 스토케 트립트랩, 부가부 지라프, 이케아 안틸로프, 야마토야 아펠 소르베" width="1200" height="675" loading="lazy">
           </div>
@@ -735,7 +756,7 @@
         </a>
 
         <!-- 글 카드 36 — 36호 · 회전형 카시트 -->
-        <a class="post-card" href="posts/convertible-carseat-2026.html" data-cat="outdoor" style="margin-top:22px">
+        <a class="post-card" data-search="36호, 회전형 카시트 회전형 카시트 외출, 안전 회전형 카시트 4종 비교 40~105cm, 360° 회전 4종 — 리클라인 5~6단계, 헤드레스트 6~12단계, isofix+서포트레그, i-size, kc 인증을 2026-12-30 공개가로 비교. 브라이텍스 듀얼픽스 플러스 싸이벡스 시로나 t 다이치 원픽스 360 플러스 조이 아이스핀 360 회전형카시트 신생아카시트 브라이텍스듀얼픽스플러스 싸이벡스시로나t 다이치원픽스360플러스 조이아이스핀360 isize 360도회전 isofix카시트 아기카시트추천 출산준비물 육아용품" href="posts/convertible-carseat-2026.html" data-cat="outdoor" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-convertible-carseat.jpg?v=1" alt="회전형 카시트 4종 실물 제품 사진 비교 — 브라이텍스 듀얼픽스 플러스, 싸이벡스 시로나 T, 다이치 원픽스 360 플러스, 조이 아이스핀 360" width="1200" height="675" loading="lazy">
           </div>
@@ -758,7 +779,7 @@
         </a>
 
         <!-- 글 카드 35 — 35호 · 신생아 바구니 카시트 -->
-        <a class="post-card" href="posts/infant-carseat-2026.html" data-cat="outdoor" style="margin-top:22px">
+        <a class="post-card" data-search="35호, 신생아 바구니 카시트 신생아 바구니 카시트 외출, 안전 신생아 바구니 카시트 4종 비교 2.8kg 초경량부터 7.1kg 캐리어 분리형까지 — i-size, 사용 키, 무게, &quot;베이스 포함&quot; 총액, 트래블 시스템을 2026-12-30 공개가로 한 표에. 싸이벡스 클라우드 t 맥시코시 코랄 슬라이드 프로 뉴나 피파 넥스트 다이치 블리바 픽스 에어 신생아바구니카시트 인펀트카시트 싸이벡스클라우드t 맥시코시코랄슬라이드프로 뉴나피파넥스트 다이치블리바픽스 isize 트래블시스템 아기카시트 신생아카시트 출산준비물 육아용품" href="posts/infant-carseat-2026.html" data-cat="outdoor" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-infant-carseat.jpg?v=1" alt="신생아 바구니 카시트 4종 실물 제품 사진 비교 — 싸이벡스 클라우드 T, 맥시코시 코랄 슬라이드 프로, 뉴나 피파 넥스트, 다이치 블리바 픽스 에어" width="1200" height="675" loading="lazy">
           </div>
@@ -781,7 +802,7 @@
         </a>
 
         <!-- 글 카드 34 — 34호 · 휴대용 유모차 -->
-        <a class="post-card" href="posts/stroller-portable-2026.html" data-cat="outdoor" style="margin-top:22px">
+        <a class="post-card" data-search="34호, 휴대용 유모차 휴대용 유모차 외출, 안전 휴대용 유모차(기내반입) 4종 비교 6.5kg부터 7.3kg까지 — 기내반입 규격, 무게, 폴딩, 등받이 각도, 최대 하중, 2026-12-30 공개가 비교. 스토케 요요5 부가부 버터플라이 2 리안 그램플러스 줄즈 에어2 휴대용유모차 기내반입유모차 유모차추천 유모차비교 스토케 요요5 부가부 버터플라이2 리안 그램플러스 줄즈 에어2 경량유모차 여행유모차 출산준비물 육아용품" href="posts/stroller-portable-2026.html" data-cat="outdoor" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-stroller-portable.jpg?v=1" alt="휴대용 유모차 4종 실물 제품 사진 비교 — 스토케 요요5, 부가부 버터플라이 2, 리안 그램플러스, 줄즈 에어2" width="1200" height="675" loading="lazy">
           </div>
@@ -804,7 +825,7 @@
         </a>
 
         <!-- 글 카드 33 — 33호 · 절충형·디럭스 유모차 -->
-        <a class="post-card" href="posts/stroller-deluxe-2026.html" data-cat="outdoor" style="margin-top:22px">
+        <a class="post-card" data-search="33호, 절충형, 디럭스 유모차 절충형, 디럭스 유모차 외출, 안전 절충형, 디럭스 유모차 4종 비교 13.4kg 하이 시트 디럭스부터 798,000원 26년형 오토폴딩까지 — 무게, 양대면, 폴딩, 바퀴, 서스펜션, 최대 하중, 2026-12-30 공개가 비교. 부가부 폭스 5 리뉴 스토케 익스플로리 엑스 잉글레시나 뉴앱티카 리안 알로 26년형 절충형유모차 디럭스유모차 유모차추천 유모차비교 부가부 폭스5리뉴 스토케 익스플로리엑스 잉글레시나 뉴앱티카 리안 알로 양대면유모차 출산준비물 육아용품" href="posts/stroller-deluxe-2026.html" data-cat="outdoor" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-stroller-deluxe.jpg?v=1" alt="절충형·디럭스 유모차 4종 실물 제품 사진 비교 — 부가부 폭스 5 리뉴, 스토케 익스플로리 엑스, 잉글레시나 뉴앱티카, 리안 알로 26년형" width="1200" height="675" loading="lazy">
           </div>
@@ -827,7 +848,7 @@
         </a>
 
         <!-- 글 카드 32 — 32호 · 아기띠·힙시트 -->
-        <a class="post-card" href="posts/baby-carrier-2026.html" data-cat="outdoor" style="margin-top:22px">
+        <a class="post-card" data-search="32호, 아기띠, 힙시트 아기띠, 힙시트 외출, 안전 아기띠, 힙시트 4종 비교 195g 신생아 슬링부터 20.4kg 올인원까지 — 무게, 신생아 사용, m자 다리, 허리 하중, 계절 메쉬, 2026-12-30 공개가 한 표에. 에르고베이비 옴니 디럭스 베이비뵨 하모니 포그내 맥스 올인원 코니아기띠 플렉스 아기띠 아기띠추천 아기띠비교 신생아아기띠 힙시트 에르고베이비 옴니디럭스 베이비뵨 하모니 포그내 맥스올인원 코니아기띠 코니플렉스 출산준비물 육아용품 m자자세" href="posts/baby-carrier-2026.html" data-cat="outdoor" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-baby-carrier.jpg?v=1" alt="아기띠·힙시트 4종 실물 제품 사진 비교 — 에르고베이비 옴니 디럭스, 베이비뵨 하모니, 포그내 맥스 올인원, 코니아기띠 플렉스" width="1200" height="675" loading="lazy">
           </div>
@@ -850,7 +871,7 @@
         </a>
 
         <!-- 글 카드 31 — 31호 · 아기 손톱깎이 -->
-        <a class="post-card" href="posts/nail-trimmer-2026.html" data-cat="hygiene" style="margin-top:22px">
+        <a class="post-card" data-search="31호, 아기 손톱깎이 아기 손톱깎이 위생, 스킨케어 아기 전동 손톱깎이 4종 비교 1.5만 원대 입문부터 usb 충전식까지 — 속도 단계, led, 월령 패드, 건전지 vs 충전, 2026-12-30 공개가 비교. 마더케이 아가드 2.0 콤비×요미락 프로 하카 haakaa 아기전동손톱깎이 아기네일트리머 유아손톱깎이 손톱깎이추천 마더케이네일트리머 아가드네일트리머 콤비네일트리머 하카네일트리머 haakaa 신생아손톱 아기손톱깎이 육아용품 육아템 출산준비물" href="posts/nail-trimmer-2026.html" data-cat="hygiene" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-nail.jpg?v=1" alt="아기 전동 손톱깎이 4종 실물 제품 사진 비교 — 마더케이, 아가드 2.0, 콤비×요미락 프로, 하카 Haakaa" width="1200" height="675" loading="lazy">
           </div>
@@ -873,7 +894,7 @@
         </a>
 
         <!-- 글 카드 30 — 30호 · 아기 콧물흡입기 -->
-        <a class="post-card" href="posts/nasal-aspirator-2026.html" data-cat="hygiene" style="margin-top:22px">
+        <a class="post-card" data-search="30호, 아기 콧물흡입기 아기 콧물흡입기 위생, 스킨케어 아기 콧물흡입기 4종 비교 유선 13단부터 3만 원대 건전지 무선까지 — 흡입력, 소음, 연속사용, 세척, 2026-12-30 공개가 비교. 노시부 프로 베베노 lb-01 브라운 bna100 휴비딕 hna-150 아기콧물흡입기 콧물흡입기추천 노시부프로 베베노콧물흡입기 브라운콧물흡입기 bna100 휴비딕콧물흡입기 hna150 전동콧물흡입기 신생아콧물흡입기 아기감기 육아용품 육아템 출산준비물" href="posts/nasal-aspirator-2026.html" data-cat="hygiene" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-nasal.jpg?v=1" alt="아기 콧물흡입기 4종 실물 제품 사진 비교 — 노시부 프로, 베베노 LB-01, 브라운 BNA100, 휴비딕 HNA-150" width="1200" height="675" loading="lazy">
           </div>
@@ -896,7 +917,7 @@
         </a>
 
         <!-- 글 카드 29 — 29호 · 유아 체온계 -->
-        <a class="post-card" href="posts/thermometer-2026.html" data-cat="hygiene" style="margin-top:22px">
+        <a class="post-card" data-search="29호, 유아 체온계 유아 체온계 위생, 스킨케어 유아 체온계 4종 비교 귀체온계 2종 vs 이마 비접촉 2종 — 측정시간, 오차 구간, 필터, 커버 교체값, 2026-12-30 공개가까지 한 표에. 브라운 irt6520 오므론 mc-523 휴비딕 fs-300 이지템 dt-060 아기체온계 유아체온계 체온계추천 브라운체온계 irt6520 오므론체온계 mc523 휴비딕체온계 fs300 이지템체온계 dt060 귀체온계 비접촉체온계 신생아준비물 육아용품 육아템" href="posts/thermometer-2026.html" data-cat="hygiene" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-thermometer.jpg?v=1" alt="유아 체온계 4종 실물 제품 사진 비교 — 브라운 IRT6520, 오므론 MC-523, 휴비딕 FS-300, 이지템 DT-060" width="1200" height="675" loading="lazy">
           </div>
@@ -919,7 +940,7 @@
         </a>
 
         <!-- 글 카드 28 — 28호 · 아기 선크림·선쿠션 -->
-        <a class="post-card" href="posts/baby-sunscreen-2026.html" data-cat="hygiene" style="margin-top:22px">
+        <a class="post-card" data-search="28호, 아기 선크림, 선쿠션 아기 선크림, 선쿠션 위생, 스킨케어 아기 썬크림, 썬쿠션 4종 비교 4종 모두 spf50+ pa++++ 무기자차 — 징크 함량, 향료, 백탁, 세안 난이도, 100g 단가를 2026-12-30 공개가로 정리. 아토팜 징크 마일드 업 선크림 라운드랩 베이비 마일드 선크림 궁중비책 모이스처 선쿠션 몽디에스 쿨링 선쿠션 아기선크림 아기썬쿠션 아토팜징크선크림 라운드랩베이비선크림 궁중비책선쿠션 몽디에스선쿠션 무기자차 spf50 아기선케어 백탁없는선크림 육아용품 신생아준비물" href="posts/baby-sunscreen-2026.html" data-cat="hygiene" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-sunscreen.jpg?v=1" alt="아기 썬크림·썬쿠션 4종 실물 제품 사진 비교 — 아토팜 징크 마일드 업 선크림, 라운드랩 베이비 마일드 선크림, 궁중비책 모이스처 선쿠션, 몽디에스 쿨링 선쿠션" width="1200" height="675" loading="lazy">
           </div>
@@ -942,7 +963,7 @@
         </a>
 
         <!-- 글 카드 27 — 27호 · 아기 수딩젤 -->
-        <a class="post-card" href="posts/baby-soothing-gel-2026.html" data-cat="hygiene" style="margin-top:22px">
+        <a class="post-card" data-search="27호, 아기 수딩젤 아기 수딩젤 위생, 스킨케어 아기 수딩젤 4종 비교 기능성 젤 로션부터 -5.7℃ 쿨링젤, 무향 비건 젤까지 — 향료, 에탄올 유무, 진정 성분, 100ml 단가 비교. 아토팜 수딩 젤 로션 몽디에스 쿨링 수딩젤 일리윤 아토 수딩 젤 궁중비책 키즈 마일드 수딩 젤 아기수딩젤 수딩젤추천 아토팜수딩젤 몽디에스수딩젤 일리윤수딩젤 궁중비책수딩젤 아기열감 땀띠케어 아기진정 쿨링젤 육아용품 신생아준비물" href="posts/baby-soothing-gel-2026.html" data-cat="hygiene" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-soothing-gel.jpg?v=1" alt="아기 수딩젤 4종 실물 제품 사진 비교 — 아토팜 수딩 젤 로션, 몽디에스 쿨링 수딩젤, 일리윤 아토 수딩 젤, 궁중비책 키즈 마일드 수딩 젤" width="1200" height="675" loading="lazy">
           </div>
@@ -965,7 +986,7 @@
         </a>
 
         <!-- 글 카드 26 — 26호 · 아기 로션·크림 -->
-        <a class="post-card" href="posts/baby-lotion-2026.html" data-cat="hygiene" style="margin-top:22px">
+        <a class="post-card" data-search="26호, 아기 로션, 크림 아기 로션, 크림 위생, 스킨케어 아기 로션, 크림 4종 비교 100ml당 3,371원 무향 로션부터 21,563원 기능성 크림까지 — 제형, 성분, 향료, 100ml 단가를 2026-12-30 공개가로 한 표에. 아토팜 mle 크림 궁중비책 모이스처 로션 몽디에스 아토 로션 일리윤 아토 로션 아기로션 아기크림 아토팜mle크림 궁중비책로션 몽디에스아토로션 일리윤세라마이드아토로션 신생아로션 아기보습제 아기피부장벽 육아용품 신생아준비물 육아템" href="posts/baby-lotion-2026.html" data-cat="hygiene" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-lotion.jpg?v=1" alt="아기 로션·크림 4종 실물 제품 사진 비교 — 아토팜 MLE 크림, 궁중비책 모이스처 로션, 몽디에스 아토 로션, 일리윤 아토 로션" width="1200" height="675" loading="lazy">
           </div>
@@ -988,7 +1009,7 @@
         </a>
 
         <!-- 글 카드 25 — 25호 · 아기 바스&amp;샴푸 -->
-        <a class="post-card" href="posts/baby-wash-2026.html" data-cat="hygiene" style="margin-top:22px">
+        <a class="post-card" data-search="25호, 아기 바스&amp;샴푸 아기 바스&amp;샴푸 위생, 스킨케어 아기 바스&amp;샴푸 4종 비교 약산성, 중성 ph, 무향, 향료, 눈 자극 테스트, 100ml당 단가까지 — 2026-12-30 공개가 비교. 아토팜 탑투토 워시 궁중비책 무스텔라 젠틀 클렌징 젤 몽디에스 바스앤샴푸 아기바스앤샴푸 아기올인원워시 아토팜탑투토워시 궁중비책 무스텔라젠틀클렌징젤 몽디에스 아기샴푸추천 약산성아기워시 신생아목욕 출산준비물 육아용품 아기목욕" href="posts/baby-wash-2026.html" data-cat="hygiene" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-wash.jpg?v=1" alt="아기 바스&amp;샴푸 4종 실물 제품 사진 비교 — 아토팜 탑투토 워시, 궁중비책, 무스텔라 젠틀 클렌징 젤, 몽디에스 바스앤샴푸" width="1200" height="675" loading="lazy">
           </div>
@@ -1011,7 +1032,7 @@
         </a>
 
         <!-- 글 카드 24 — 24호 · 아기 욕조 -->
-        <a class="post-card" href="posts/baby-bathtub-2026.html" data-cat="hygiene" style="margin-top:22px">
+        <a class="post-card" data-search="24호, 아기 욕조 아기 욕조 위생, 스킨케어 아기 욕조 4종 비교 접지 않는 통욕조, 납작 접이식, 공기주입식, 겹쳐 보관 2in1 — 등받이, 배수 마개, 보관 방식, 사용 연령, 2026-12-30 공개가 비교. 슈너글 국민 아기욕조 스토케 플렉시바스 리첼 베이비바스 플러스k 두리 신생아 욕조 2in1 아기욕조 신생아욕조 아기욕조추천 슈너글아기욕조 스토케플렉시바스 리첼베이비바스 두리아기욕조 접이식아기욕조 신생아목욕 출산준비물 육아용품 아기목욕" href="posts/baby-bathtub-2026.html" data-cat="hygiene" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-bathtub.jpg?v=1" alt="아기 욕조 4종 실물 제품 사진 비교 — 슈너글 국민 아기욕조, 스토케 플렉시바스, 리첼 베이비바스 플러스K, 두리 신생아 욕조 2in1" width="1200" height="675" loading="lazy">
           </div>
@@ -1034,7 +1055,7 @@
         </a>
 
         <!-- 글 카드 23 — 23호 · 아기 비데 -->
-        <a class="post-card" href="posts/baby-bidet-2026.html" data-cat="hygiene" style="margin-top:22px">
+        <a class="post-card" data-search="23호, 아기 비데 아기 비데 위생, 스킨케어 아기 비데 4종 비교 1만 원대 흡착형부터 물 고임 없는 u자형 4way까지 — 흡착, 등받이, 배수 구조, 사용 월령, 2026-12-30 공개가 한 표에. 말랑하니 세면대형 두리 4way 머머 아기비데 베이비코콜라 2.0 아기비데 아기비데추천 신생아엉덩이씻기기 말랑하니아기비데 두리아기비데 머머아기비데 베이비코콜라 세면대아기비데 출산준비물 육아용품 신생아목욕 육아템" href="posts/baby-bidet-2026.html" data-cat="hygiene" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-bidet.jpg?v=1" alt="아기 비데 4종 실물 제품 사진 비교 — 말랑하니 세면대형, 두리 4way, 머머 아기비데, 베이비코콜라 2.0" width="1200" height="675" loading="lazy">
           </div>
@@ -1057,7 +1078,7 @@
         </a>
 
         <!-- 글 카드 22 — 22호 · 분유제조기 -->
-        <a class="post-card" href="posts/formula-maker-2026.html" data-cat="feeding" style="margin-top:22px">
+        <a class="post-card" data-search="22호, 분유제조기 분유제조기 수유, 이유식 분유제조기 4종 비교 조유 단위(30ml vs 10ml vs 1ml), 조유 속도(13초 vs 90초), 깔때기 자동 세척, 2026-12-30 공식몰 가격 비교. 베이비브레짜 포뮬러 프로 어드밴스드 버들 맘마 plus 2세대 브라비 플러스 에디슨 플러스 분유제조기 분유제조기추천 자동분유제조기 베이비브레짜 버들맘마 브라비 에디슨분유제조기 분유머신 신생아준비물 출산준비물 맘마존 육아용품" href="posts/formula-maker-2026.html" data-cat="feeding" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-maker.jpg?v=1" alt="분유제조기 4종 실물 제품 사진 비교 — 베이비브레짜 포뮬러 프로 어드밴스드, 버들 맘마 PLUS 2세대, 브라비 플러스, 에디슨 플러스" width="1200" height="675" loading="lazy">
           </div>
@@ -1080,7 +1101,7 @@
         </a>
 
         <!-- 글 카드 21 — 21호 · 분유포트 -->
-        <a class="post-card" href="posts/formula-kettle-2026.html" data-cat="feeding" style="margin-top:22px">
+        <a class="post-card" data-search="21호, 분유포트 분유포트 수유, 이유식 분유포트 4종 비교 주전자형 1종과 자동출수 3종 — 용량(1.3~1.7l), 온도, 출수 단위(1ml vs 5ml vs 10ml), 물통 분리 세척, 2026-12-30 공개가 비교. 보르르 b17-505 릴리브 듀얼저울 pro 모윰 출수형 라비킷 4세대 분유포트 분유포트추천 보르르분유포트 릴리브분유포트 모윰분유포트 라비킷분유포트 자동출수분유포트 주전자형분유포트 신생아준비물 출산준비물 맘마존 육아용품" href="posts/formula-kettle-2026.html" data-cat="feeding" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-kettle.jpg?v=1" alt="분유포트 4종 실물 제품 사진 비교 — 보르르 B17-505, 릴리브 듀얼저울 PRO, 모윰 출수형, 라비킷 4세대" width="1200" height="675" loading="lazy">
           </div>
@@ -1103,7 +1124,7 @@
         </a>
 
         <!-- 글 카드 20 — 20호 · 젖병소독기 -->
-        <a class="post-card" href="posts/bottle-sterilizer-2026.html" data-cat="feeding" style="margin-top:22px">
+        <a class="post-card" data-search="20호, 젖병소독기 젖병소독기 수유, 이유식 아기 젖병소독기 4종 비교 uv-c led 램프 개수(18개 vs 12개 vs 9개), 젖병 수납(32개 vs 16개), 건조 시간(20분 vs 28분), 2026-12-30 공식몰 가격까지 한 표에. 유팡 시그니처2 플러스 해님 스마트듀오 스펙트라 uv-led 폴레드 픽셀 젖병소독기 젖병소독기추천 유팡시그니처2 해님스마트듀오 스펙트라젖병소독기 폴레드픽셀 uvled소독기 신생아준비물 출산준비물 맘마존 육아용품 육아템" href="posts/bottle-sterilizer-2026.html" data-cat="feeding" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-sterilizer.jpg?v=1" alt="아기 젖병소독기 4종 실물 제품 사진 비교 — 유팡 시그니처2 플러스, 해님 스마트듀오, 스펙트라 UV-LED, 폴레드 픽셀" width="1200" height="675" loading="lazy">
           </div>
@@ -1126,7 +1147,7 @@
         </a>
 
         <!-- 글 카드 19 — 19호 · 아기 젖병세정제 -->
-        <a class="post-card" href="posts/bottle-cleanser-2026.html" data-cat="feeding" style="margin-top:22px">
+        <a class="post-card" data-search="19호, 아기 젖병세정제 아기 젖병세정제 수유, 이유식 아기 젖병세정제 4종 비교 거품형 2종과 액상형 2종 — 성분 등급, 표준 사용량, 리필 단가, 2026-12-30 공개가 비교. 비앤비 거품형 네이쳐러브메레 거품형 블랑101 리퀴드 마더케이 디아 젖병세정제 젖병세정제추천 비앤비젖병세정제 네이쳐러브메레 블랑101 마더케이디아 거품형젖병세정제 신생아준비물 젖병세척 분유때 육아용품 육아템" href="posts/bottle-cleanser-2026.html" data-cat="feeding" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-bottle-cleanser.jpg?v=1" alt="아기 젖병세정제 4종 실물 제품 사진 비교 — 비앤비 거품형, 네이쳐러브메레 거품형, 블랑101 리퀴드, 마더케이 디아" width="1200" height="675" loading="lazy">
           </div>
@@ -1149,7 +1170,7 @@
         </a>
 
         <!-- 글 카드 18 — 18호 · 아기 세탁세제 -->
-        <a class="post-card" href="posts/baby-detergent-2026.html" data-cat="hygiene" style="margin-top:22px">
+        <a class="post-card" data-search="18호, 아기 세탁세제 아기 세탁세제 위생, 스킨케어 아기 세탁세제 4종 비교 중성 무향 3종과 고농축 식물성 1종 — 형광증백제 무첨가, 표준 사용량, 회당 단가, 2026-12-30 공개가 비교. 비앤비 시그니처 블랑101 무향 베베숲 이지캡 르주르 유아 아기세탁세제 아기세제추천 비앤비세탁세제 블랑101 베베숲세탁세제 르주르 중성세제 무향세제 무형광증백제 신생아세탁 육아용품 육아템" href="posts/baby-detergent-2026.html" data-cat="hygiene" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-detergent.jpg?v=1" alt="아기 세탁세제 4종 실물 제품 사진 비교 — 비앤비 시그니처, 블랑101 무향, 베베숲 이지캡, 르주르 유아" width="1200" height="675" loading="lazy">
           </div>
@@ -1172,7 +1193,7 @@
         </a>
 
         <!-- 글 카드 17 — 17호 · 아기 물티슈 -->
-        <a class="post-card" href="posts/baby-wipes-2026.html" data-cat="hygiene" style="margin-top:22px">
+        <a class="post-card" data-search="17호, 아기 물티슈 아기 물티슈 위생, 스킨케어 아기 물티슈 4종 비교 75gsm 도톰 엠보싱부터 63gsm 가성비까지 — 평량, 성분, 시험, 매수, 1매 단가, 2026-12-30 공개가까지 한 표에. 베베숲 시그니처 블루 브라운 오리지널 앙블랑 인디핑크 아토마일드 프리미엄 아기물티슈 물티슈추천 베베숲물티슈 브라운물티슈 앙블랑물티슈 아토마일드 물티슈비교 물티슈평량 신생아준비물 육아용품 기저귀발진 육아템" href="posts/baby-wipes-2026.html" data-cat="hygiene" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-wipes.jpg?v=1" alt="아기 물티슈 4종 실물 제품 사진 비교 — 베베숲 시그니처 블루, 브라운 오리지널, 앙블랑 인디핑크, 아토마일드 프리미엄" width="1200" height="675" loading="lazy">
           </div>
@@ -1195,7 +1216,7 @@
         </a>
 
         <!-- 글 카드 16 — 16호 · 기저귀 발진 크림 -->
-        <a class="post-card" href="posts/bepanthen-rash-cream-2026.html" data-cat="hygiene" style="margin-top:22px">
+        <a class="post-card" data-search="16호, 기저귀 발진 크림 기저귀 발진 크림 위생, 스킨케어 비판텐 연고 &amp; 기저귀 발진 크림 4종 덱스판테놀 5% 연고는 온라인 판매 불가 — 징크, 판테놀 크림 3종과 성분, 용량, g당 단가 비교, 바르는 순서까지. 비판텐(약국) 궁중비책 다이애퍼 크림 아토팜 판테놀 크림 베베가닉 프라임 크림 비판텐연고 기저귀발진크림 아기엉덩이크림 덱스판테놀 징크옥사이드 궁중비책다이애퍼크림 아토팜판테놀크림 베베가닉프라임크림 기저귀발진 육아용품비교 아기피부" href="posts/bepanthen-rash-cream-2026.html" data-cat="hygiene" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-rash-cream.jpg?v=1" alt="비판텐 연고 &amp; 기저귀 발진 크림 4종 실물 제품 사진 비교 — 비판텐(약국), 궁중비책 다이애퍼 크림, 아토팜 판테놀 크림, 베베가닉 프라임 크림" width="1200" height="675" loading="lazy">
           </div>
@@ -1218,7 +1239,7 @@
         </a>
 
         <!-- 글 카드 15 — 15호 · 아기 기저귀 -->
-        <a class="post-card" href="posts/diaper-2026.html" data-cat="hygiene" style="margin-top:22px">
+        <a class="post-card" data-search="15호, 아기 기저귀 아기 기저귀 위생, 스킨케어 아기 기저귀 4종 비교 (장당 단가) 4단계 120~240매를 장당 389~462원으로 — 밴드형/팬티형, 매수 확인법, 밤기저귀 라인까지. 하기스 네이처메이드 페넬로페 씬씬씬 플러스 마미포코 하이퍼드라이 보솜이 소프티소프트 아기기저귀 기저귀추천 기저귀장당단가 밴드형팬티형 하기스네이처메이드 페넬로페씬씬씬 마미포코하이퍼드라이 보솜이소프티소프트 밤기저귀 기저귀발진 육아용품비교 돌전후기저귀" href="posts/diaper-2026.html" data-cat="hygiene" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-diaper.jpg?v=1" alt="아기 기저귀 4종 실물 제품 사진 비교 — 하기스 네이처메이드, 페넬로페 씬씬씬 플러스, 마미포코 하이퍼드라이, 보솜이 소프티소프트" width="1200" height="675" loading="lazy">
           </div>
@@ -1241,7 +1262,7 @@
         </a>
 
         <!-- 글 카드 14 — 14호 · 아기 젖꼭지 -->
-        <a class="post-card" href="posts/bottle-nipple-2026.html" data-cat="feeding" style="margin-top:22px">
+        <a class="post-card" data-search="14호, 아기 젖꼭지 아기 젖꼭지 수유, 이유식 아기 젖꼭지 4종 비교 ss~3l, 0~4단계 이름이 다 달라서 — 단계별 개월, 원형/y컷, 젖병 호환, 2~3개월 교체 주기까지 한 표에. 더블하트 모유실감 3세대 헤겐 비중심 모윰 리얼핏 닥터브라운 옵션스 플러스 아기젖꼭지 젖병젖꼭지 젖꼭지단계 젖꼭지교체시기 더블하트젖꼭지 모유실감3세대 헤겐젖꼭지 모윰리얼핏 닥터브라운젖꼭지 젖꼭지호환 신생아젖병 육아용품비교" href="posts/bottle-nipple-2026.html" data-cat="feeding" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-nipple.jpg?v=1" alt="아기 젖꼭지 4종 실물 제품 사진 비교 — 더블하트 모유실감 3세대, 헤겐 비중심, 모윰 리얼핏, 닥터브라운 옵션스 플러스" width="1200" height="675" loading="lazy">
           </div>
@@ -1264,7 +1285,7 @@
         </a>
 
         <!-- 글 카드 13 — 13호 · 젖병 -->
-        <a class="post-card" href="posts/baby-bottle-2026.html" data-cat="feeding" style="margin-top:22px">
+        <a class="post-card" data-search="13호, 젖병 젖병 수유, 이유식 아기 젖병 4종 비교 (ppsu, 유리, 실리콘) 150~240ml, 배앓이 방지 구조, 젖꼭지 단계 호환, 열탕, 내열 180°c까지 비교. 헤겐 더블하트 닥터브라운 모윰 아기젖병 젖병추천 신생아젖병 ppsu젖병 유리젖병 실리콘젖병 헤겐 더블하트 닥터브라운 모윰 젖병소독 출산준비물 수유용품 육아용품" href="posts/baby-bottle-2026.html" data-cat="feeding" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-bottle.jpg?v=1" alt="아기 젖병 4종 실물 제품 사진 비교 — 헤겐, 더블하트, 닥터브라운, 모윰" width="1200" height="675" loading="lazy">
           </div>
@@ -1287,7 +1308,7 @@
         </a>
 
         <!-- 글 카드 12 — 12호 · 쪽쪽이 -->
-        <a class="post-card" href="posts/pacifier-2026.html" data-cat="feeding" style="margin-top:22px">
+        <a class="post-card" data-search="12호, 쪽쪽이 쪽쪽이 수유, 이유식 아기 쪽쪽이(공갈젖꼭지) 4종 비교 천연고무 vs 실리콘, 통기 구멍, 일체형 구조, 열탕 소독 가능 여부와 단계, 월령까지. 빕스 모윰 닥터브라운 더블하트 쪽쪽이 공갈젖꼭지 신생아쪽쪽이 아기쪽쪽이 쪽쪽이추천 빕스쪽쪽이 bibs 모윰 닥터브라운 더블하트 쪽쪽이단계 쪽쪽이소독 육아용품 출산준비물" href="posts/pacifier-2026.html" data-cat="feeding" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-pacifier.jpg?v=1" alt="아기 쪽쪽이 4종 실물 제품 사진 비교 — 빕스, 모윰, 닥터브라운, 더블하트" width="1200" height="675" loading="lazy">
           </div>
@@ -1310,7 +1331,7 @@
         </a>
 
         <!-- 글 카드 11 — 11호 · 실내 미끄럼틀 -->
-        <a class="post-card" href="posts/indoor-slide-2026.html" data-cat="growth" style="margin-top:22px">
+        <a class="post-card" data-search="11호, 실내 미끄럼틀 실내 미끄럼틀 침구, 발육 아기 실내 미끄럼틀 4종 비교 접이식, 2단 접이, 3단 높이조절, 쿠션 — 116~175cm, 하중 25~30kg, kc 번호까지 한 표에. 지아지조 유닛키즈 토이모나크 아베크 아기미끄럼틀 실내미끄럼틀 접이식미끄럼틀 유아미끄럼틀 미끄럼틀추천 돌아기 실내놀이기구 지아지조 유닛키즈 토이모나크 아베크 겨울방학 육아용품 kc인증" href="posts/indoor-slide-2026.html" data-cat="growth" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-slide.jpg?v=1" alt="아기 실내 미끄럼틀 4종 실물 제품 사진 비교 — 지아지조, 유닛키즈, 토이모나크, 아베크" width="1200" height="675" loading="lazy">
           </div>
@@ -1333,7 +1354,7 @@
         </a>
 
         <!-- 글 카드 10 — 10호 · 기저귀 갈이대 -->
-        <a class="post-card" href="posts/diaper-changer-2026.html" data-cat="hygiene" style="margin-top:22px">
+        <a class="post-card" data-search="10호, 기저귀 갈이대 기저귀 갈이대 위생, 스킨케어 기저귀 갈이대 4종 비교 원목 11kg부터 접이식 40kg, 3단 높이, 바퀴, 안전벨트까지 — 하중, 수납, kc 인증, 2026-12-30 공개가 비교. ikea 스니글라르 아가짱 접이식 소베맘 3세대 아가드 이지폴딩 기저귀갈이대 기저귀교환대 기갈대 접이식기저귀교환대 원목기저귀교환대 아가짱 소베맘 아가드 ikea 스니글라르 출산준비물 육아가구" href="posts/diaper-changer-2026.html" data-cat="hygiene" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-diaper-changer.jpg?v=1" alt="기저귀 갈이대 4종 실물 제품 사진 비교 — IKEA 스니글라르, 아가짱 접이식, 소베맘 3세대, 아가드 이지폴딩" width="1200" height="675" loading="lazy">
           </div>
@@ -1356,7 +1377,7 @@
         </a>
 
         <!-- 글 카드 9 — 9호 · 아기 겨울 내복 -->
-        <a class="post-card" href="posts/winter-innerwear-2026.html" data-cat="outdoor" style="margin-top:22px">
+        <a class="post-card" data-search="9호, 아기 겨울 내복 아기 겨울 내복 외출, 안전 아기 겨울 내복 4종 비교 얇은 히트텍, 모달 골지, 도톰 기모, 수피마 면 — 혼용률, 사이즈, 세탁, 건조기, kc 인증, 2026-12-30 공개가 비교. 유니클로 히트텍 해피프린스 포코 모달 모이몰른 리온 기모 오가닉맘 수피마 아기겨울내복 아기내의 아기히트텍 유니클로베이비히트텍 아기기모내복 모이몰른 아기모달내복 해피프린스 오가닉맘 수피마 유아실내복 어린이집여벌옷 겨울육아" href="posts/winter-innerwear-2026.html" data-cat="outdoor" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-winter-innerwear.jpg?v=1" alt="아기 겨울 내복 4종 실물 제품 사진 비교 — 유니클로 히트텍, 해피프린스 포코 모달, 모이몰른 리온 기모, 오가닉맘 수피마" width="1200" height="675" loading="lazy">
           </div>
@@ -1379,7 +1400,7 @@
         </a>
 
         <!-- 글 카드 8 — 8호 · 아기 헤어핀 -->
-        <a class="post-card" href="posts/baby-hairpin-2026.html" data-cat="hygiene" style="margin-top:22px">
+        <a class="post-card" data-search="8호, 아기 헤어핀 아기 헤어핀 위생, 스킨케어 아기 헤어핀 4종 비교 집게핀 3종, 똑딱핀, 벨벳 2p, kc 인증번호 공개 집게 세트 — 연령 표기, 무니켈 핀대, 2026-12-30 공개가까지 한 표에. 해피프린스 하이니 큐피드 똑딱핀 채니봉봉 벨벳 써니 프렌드 시스루 리본 아기헤어핀 아기똑딱핀 유아집게핀 벨벳헤어핀 배냇머리헤어핀 kc인증헤어핀 무니켈핀대 해피프린스 채니봉봉 써니프렌드 여아헤어핀 아기용품" href="posts/baby-hairpin-2026.html" data-cat="hygiene" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-hairpin.jpg?v=1" alt="아기 헤어핀 4종 실물 제품 사진 비교 — 해피프린스 하이니, 큐피드 똑딱핀, 채니봉봉 벨벳, 써니 프렌드 시스루 리본" width="1200" height="675" loading="lazy">
           </div>
@@ -1401,7 +1422,7 @@
           </div>
         </a>
 
-        <a class="post-card" href="posts/wrist-brace-2026.html" data-cat="birth" style="margin-top:22px">
+        <a class="post-card" data-search="7호, 손목보호대 손목보호대 출산, 산모 산후 손목보호대 4종 비교 프라하우스, 맘바디 건심줄, 말랑하니 엄지프리, 아나파 하드를 엄지 고정 방식, 두께, 좌우 구분, 세탁, 가격까지 한 표로 정리했습니다. 프라하우스 2매입 맘바디 건심줄 말랑하니 엄지프리 아나파 하드 산후손목보호대 육아손목보호대 엄지고정손목보호대 임산부손목보호대 손목아대 드퀘르뱅건초염 산후조리 프라하우스 맘바디 말랑하니 아나파 출산준비물" href="posts/wrist-brace-2026.html" data-cat="birth" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-wrist-brace.jpg?v=1" alt="산후 손목보호대 4종 실물 제품 사진 비교 — 프라하우스 12,000원, 맘바디 건심줄 21,900원, 말랑하니 엄지프리 15,900원~, 아나파 하드 15,900원" width="1200" height="675" loading="lazy">
           </div>
@@ -1423,7 +1444,7 @@
           </div>
         </a>
 
-        <a class="post-card" href="posts/postpartum-belt-2026.html" data-cat="birth" style="margin-top:22px">
+        <a class="post-card" data-search="6호, 산후 복대 산후 복대 출산, 산모 산후 복대 4종 비교 맘바디, 마더케이 솔루티오, 아나파, 프라하우스를 높이, 압박 조절, 소재, 사이즈 교환 정책, 가격까지 한 표로 정리했습니다. 맘바디 복직개 마더케이 솔루티오 아나파 산후복대 프라하우스 sp401 산후복대 산후복대추천 제왕절개복대 자연분만복대 복직근이개 출산후복대 산모복대 맘바디 마더케이 솔루티오 아나파 프라하우스 산후조리" href="posts/postpartum-belt-2026.html" data-cat="birth" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-postpartum-belt.jpg?v=1" alt="산후 복대 4종 실물 제품 사진 비교 — 맘바디 32,900원, 마더케이 솔루티오 31,900원, 아나파 29,800원, 프라하우스 22,400원" width="1200" height="675" loading="lazy">
           </div>
@@ -1445,7 +1466,7 @@
           </div>
         </a>
 
-        <a class="post-card" href="posts/maternity-belt-2026.html" data-cat="birth" style="margin-top:22px">
+        <a class="post-card" data-search="5호, 산전 복대 산전 복대 출산, 산모 임산부 산전 복대 4종 비교 맘스데이, 프라하우스, 마미즈, 베이비무브 드림벨트를 형태, 사이즈, 조절 범위, 통기성, 가격까지 한 표로 정리했습니다. 맘스데이 ms13002 프라하우스 sp400 마미즈 국산 베이비무브 드림벨트 산전복대 임산부복대 임산부허리보호대 산전복대추천 임산부용품 맘스데이 프라하우스 마미즈 베이비무브 임신중기 임신후기 육아준비" href="posts/maternity-belt-2026.html" data-cat="birth" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-maternity-belt.jpg?v=1" alt="임산부 산전 복대 4종 실물 제품 사진 비교 — 맘스데이 28,900원~, 프라하우스 23,200원, 마미즈 24,000원, 베이비무브 드림벨트 30,000원" width="1200" height="675" loading="lazy">
           </div>
@@ -1467,7 +1488,7 @@
           </div>
         </a>
 
-        <a class="post-card" href="posts/saline-spray-2026.html" data-cat="hygiene" style="margin-top:22px">
+        <a class="post-card" data-search="4호, 비강분무액 비강분무액 위생, 스킨케어 아기, 성인 비강분무액(스프레이식 식염수) 4종 비교 페스 내추럴, 호주 fess 하이퍼토닉, 코잘에스, 피지오머 베이비를 등장액/고장액 여부, 성분, 사용 연령, 분사 특성, 약국, 직구 가격까지 한 표로 정리했습니다. 페스 내추럴 fess 하이퍼토닉 3% 코잘에스 피지오머 베이비 비강분무액 코세척 비강세척제 페스내추럴 fess하이퍼토닉 코잘에스 피지오머 아기코세척 식염수스프레이 소아코막힘" href="posts/saline-spray-2026.html" data-cat="hygiene" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-saline.jpg?v=1" alt="아기·성인 비강분무액 4종 실물 제품 사진 비교 — 한독 페스 내추럴, 호주 FESS 하이퍼토닉 3%, 유유제약 코잘에스, 유유제약 피지오머 베이비" width="1200" height="675" loading="lazy">
           </div>
@@ -1489,7 +1510,7 @@
           </div>
         </a>
 
-        <a class="post-card" href="posts/soundbook-2026.html" data-cat="growth" style="margin-top:22px">
+        <a class="post-card" data-search="3호, 사운드북 사운드북 침구, 발육 돌아기 어린이집 선물 사운드북 4종 비교 핑크퐁 크리스마스 캐럴, 베베핀 크리스마스 동요, 튤립 사운드북, 어스본 동물 농장을 40cm 제한, 수록곡, kc 인증, 건전지, 가격까지 한 표로 정리했습니다. 핑크퐁 크리스마스 캐럴 베베핀 크리스마스 동요 튤립 사운드북 어스본 동물 농장 돌아기선물 사운드북 어린이집선물 핑크퐁사운드북 튤립사운드북 어스본사운드북 크리스마스선물 육아템 40cm선물" href="posts/soundbook-2026.html" data-cat="growth" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-soundbook.jpg?v=1" alt="돌아기 사운드북 4종 실물 제품 사진 비교 — 핑크퐁 크리스마스 캐럴, 베베핀 크리스마스 동요, 튤립 아기 사랑 동요, 어스본 동물 농장" width="1200" height="675" loading="lazy">
           </div>
@@ -1511,7 +1532,7 @@
           </div>
         </a>
 
-        <a class="post-card" href="posts/humidifier-2026.html" data-cat="hygiene" style="margin-top:22px">
+        <a class="post-card" data-search="2호, 가습기 가습기 위생, 스킨케어 육아용 4l 이상 대용량 가습기 4종 비교 에어메이드 아쿠아마린 9l, 위닉스 올케어 올바른 4l, 르젠 퓨어미스트 4l, 위도어 5l을 가습 방식, 용량, 통세척, 소음, 소비전력, 가격까지 한 표로 정리했습니다. 에어메이드 amh-9002 위닉스 wl4m400-nwk 르젠 lzhd-h05 위도어 wdr-ht001 대용량가습기 아기가습기 육아가전 복합식가습기 가열식가습기 에어메이드가습기 위닉스가습기 르젠가습기 위도어가습기 가습기비교" href="posts/humidifier-2026.html" data-cat="hygiene" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-humidifier.jpg?v=1" alt="육아용 4L 이상 대용량 가습기 4종 실물 제품 사진 비교 — 에어메이드 AMH-9002 138,140원, 위닉스 WL4M400-NWK 117,200원, 르젠 LZHD-H05 198,000원, 위도어 WDR-HT001 135,000원" width="1200" height="675" loading="lazy">
           </div>
@@ -1533,7 +1554,7 @@
           </div>
         </a>
 
-        <a class="post-card" href="posts/dishwasher-2026.html" data-cat="feeding" style="margin-top:22px">
+        <a class="post-card" data-search="1호, 식기세척기 식기세척기 수유, 이유식 카운터탑 6인용 식기세척기 4종 비교 쌍둥이 젖병 세척용으로 알아본 카운터탑 6인용 식기세척기 4종(삼성, 쿠쿠, 쉐프본, lg)을 열풍건조, 자동문열림, 살균, 설치 방식, 에너지 등급, 가격까지 한 표로 정리했습니다. 삼성 dw30fb305 쿠쿠 cdw-d0620twe 쉐프본 워시폴8 ai lg dtc2nh 카운터탑식기세척기 6인용식기세척기 젖병식기세척기 젖병세척 열풍건조식기세척기 삼성식기세척기 쿠쿠식기세척기 쉐프본식기세척기 lg디오스식기세척기 육아가전" href="posts/dishwasher-2026.html" data-cat="feeding" style="margin-top:22px">
           <div class="cover">
             <img src="assets/img/cover-dishwasher.jpg?v=1" alt="카운터탑 6인용 식기세척기 4종 실물 제품 사진 비교 — 삼성 DW30FB305 701,200원, 쿠쿠 CDW-D0620TWE 382,100원, 쉐프본 WQP6-8404Y1-KR 489,000원, LG DTC2NH 913,350원 품절" width="1200" height="675" loading="lazy">
           </div>
@@ -1592,6 +1613,7 @@
       <p class="foot-disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
       <nav aria-label="바닥글 메뉴">
         <a href="./">홈</a>
+        <a href="top-picks.html">고단가 Top 10 비교 허브</a>
         <a href="posts/dishwasher-2026.html">1호 · 식기세척기 4종 비교</a>
         <a href="posts/humidifier-2026.html">2호 · 대용량 가습기 4종 비교</a>
         <a href="posts/soundbook-2026.html">3호 · 돌아기 사운드북 4종 비교</a>
@@ -1656,23 +1678,44 @@
       var btns = Array.prototype.slice.call(document.querySelectorAll('.cat-btn'));
       var cards = Array.prototype.slice.call(document.querySelectorAll('#notes .post-card'));
       var status = document.getElementById('cat-status');
-      function apply(cat) {
+      var input = document.getElementById('search-input');
+      var clearBtn = document.getElementById('search-clear');
+      var emptyMsg = document.getElementById('search-empty');
+      var activeCat = 'all';
+      function norm(s) { return (s || '').toLowerCase().replace(/\s+/g, ' ').trim(); }
+      function apply() {
+        var q = norm(input ? input.value : '');
+        var terms = q ? q.split(' ') : [];
         var shown = 0;
         cards.forEach(function (card) {
-          var show = cat === 'all' || card.getAttribute('data-cat') === cat;
-          if (show) { card.removeAttribute('hidden'); shown++; } else { card.setAttribute('hidden', ''); }
+          var catOk = activeCat === 'all' || card.getAttribute('data-cat') === activeCat;
+          var hay = norm(card.getAttribute('data-search') + ' ' + card.textContent);
+          var qOk = terms.every(function (t) { return hay.indexOf(t) !== -1; });
+          if (catOk && qOk) { card.removeAttribute('hidden'); shown++; } else { card.setAttribute('hidden', ''); }
         });
         btns.forEach(function (b) {
-          var on = b.getAttribute('data-cat') === cat;
+          var on = b.getAttribute('data-cat') === activeCat;
           b.classList.toggle('is-active', on);
           b.setAttribute('aria-pressed', on ? 'true' : 'false');
         });
-        var label = cat === 'all' ? '전체' : btns.filter(function (b) { return b.getAttribute('data-cat') === cat; })[0].getAttribute('data-label');
-        if (status) { status.textContent = label + ' ' + shown + '편'; }
+        var label = activeCat === 'all' ? '전체' : btns.filter(function (b) { return b.getAttribute('data-cat') === activeCat; })[0].getAttribute('data-label');
+        if (status) {
+          if (q) { status.textContent = '검색 결과 ' + shown + '편 (' + label + ')'; }
+          else { status.textContent = label + ' ' + shown + '편'; }
+        }
+        if (clearBtn) { clearBtn.hidden = !q; }
+        if (emptyMsg) { emptyMsg.hidden = !(q && shown === 0); }
       }
       btns.forEach(function (b) {
-        b.addEventListener('click', function () { apply(b.getAttribute('data-cat')); });
+        b.addEventListener('click', function () { activeCat = b.getAttribute('data-cat'); apply(); });
       });
+      if (input) {
+        input.addEventListener('input', apply);
+        input.addEventListener('search', apply);
+      }
+      if (clearBtn) {
+        clearBtn.addEventListener('click', function () { input.value = ''; apply(); input.focus(); });
+      }
     })();
   </script>
 </body>
