@@ -50,11 +50,15 @@ GitHub Pages로 배포되며, 정적 HTML/CSS만 사용합니다(빌드 과정 �
 - 44호 글(이유식 마스터기·찜기): https://logusnaro.github.io/baby-home-picks/posts/baby-food-maker-2026.html (짧은 주소 `/44`)
 - 45호 글(이유식 용기): https://logusnaro.github.io/baby-home-picks/posts/baby-food-container-2026.html (짧은 주소 `/45`)
 - 46호 글(아기 빨대컵·스파우트컵): https://logusnaro.github.io/baby-home-picks/posts/straw-cup-2026.html (짧은 주소 `/46`)
+- 47호 글(아기 칫솔·유아 치약): https://logusnaro.github.io/baby-home-picks/posts/toothbrush-paste-2026.html (짧은 주소 `/47`)
+- 48호 글(유아 유산균): https://logusnaro.github.io/baby-home-picks/posts/probiotics-2026.html (짧은 주소 `/48`)
+- 49호 글(아기 비타민D 드롭): https://logusnaro.github.io/baby-home-picks/posts/vitamin-d-2026.html (짧은 주소 `/49`)
+- 50호 글(휴대용 기저귀가방·유모차가방): https://logusnaro.github.io/baby-home-picks/posts/diaper-bag-2026.html (짧은 주소 `/50`)
 
 ## 폴더 구조
 
 ```
-index.html                        홈 — 최신 비교 노트 카드(46호~1호) + 카테고리 필터 + 원칙
+index.html                        홈 — 최신 비교 노트 카드(50호~1호) + 카테고리 필터 + 원칙
 posts/dishwasher-2026.html             1호 — 카운터탑 6인용 식기세척기 4종 비교 (가격 조회 2026-12-26)
 posts/humidifier-2026.html             2호 — 육아용 4L 이상 대용량 가습기 4종 비교 (가격 조회 2026-12-30)
 posts/soundbook-2026.html              3호 — 돌아기 어린이집 선물 사운드북 4종 비교 (가격 조회 2026-12-30)
@@ -101,15 +105,19 @@ posts/bouncer-2026.html                43호 — 아기 바운서·스윙 4종 �
 posts/baby-food-maker-2026.html        44호 — 이유식 마스터기·찜기 4종 비교 (가격 조회 2026-12-30)
 posts/baby-food-container-2026.html    45호 — 이유식 용기 4종 비교 (가격 조회 2026-12-30)
 posts/straw-cup-2026.html              46호 — 아기 빨대컵·스파우트컵 4종 비교 (가격 조회 2026-12-30)
-1.html ~ 46.html                  짧은 주소 리다이렉트(/baby-home-picks/2 등, meta refresh + JS)
-1/ ~ 46/                          짧은 주소 슬래시 경로용 index.html (같은 내용)
+posts/toothbrush-paste-2026.html       47호 — 아기 칫솔·유아 치약 4종 비교 (가격 조회 2026-12-30)
+posts/probiotics-2026.html             48호 — 유아 유산균 4종 비교 (가격 조회 2026-12-30)
+posts/vitamin-d-2026.html              49호 — 아기 비타민D 드롭 4종 비교 (가격 조회 2026-12-30)
+posts/diaper-bag-2026.html             50호 — 휴대용 기저귀가방·유모차가방 4종 비교 (가격 조회 2026-12-30)
+1.html ~ 50.html                  짧은 주소 리다이렉트(/baby-home-picks/2 등, meta refresh + JS)
+1/ ~ 50/                          짧은 주소 슬래시 경로용 index.html (같은 내용)
 assets/style.css                  공통 스타일 (모바일 우선, v=4)
 assets/favicon.svg                파비콘
 assets/og-cover.png               OpenGraph 공유 이미지 (1200×630)
-assets/img/cover-*.jpg            홈 카드 대표 콜라주 (1200×675, 46장)
+assets/img/cover-*.jpg            홈 카드 대표 콜라주 (1200×675, 50장)
 assets/img/dw-*.jpg · hm-*.jpg · sb-*.jpg · sl-*.jpg · mb-*.jpg · pb-*.jpg · wr-*.jpg/.png   1~7호 실물 사진
-assets/img/08-*.jpg ~ 46-*.jpg    8~46호 실물 제품 사진 156장 (공식몰·제조사 공개 이미지)
-robots.txt · sitemap.xml          검색엔진용 (sitemap 47개 URL)
+assets/img/08-*.jpg ~ 50-*.jpg    8~50호 실물 제품 사진 172장 (공식몰·제조사 공개 이미지)
+robots.txt · sitemap.xml          검색엔진용 (sitemap 51개 URL)
 .nojekyll                         Jekyll 처리 건너뛰기
 ```
 
@@ -124,9 +132,9 @@ robots.txt · sitemap.xml          검색엔진용 (sitemap 47개 URL)
 4. `sitemap.xml`에 새 글 URL을 추가하고 `lastmod`를 갱신합니다.
 5. `git add . && git commit -m "post: …"` 후 `main`과 `gh-pages` 두 브랜치에 모두 푸시합니다 — 1~2분 뒤 Pages에 자동 반영됩니다.
 
-## 쿠팡 파트너스 링크 연결 방법 (2~46호)
+## 쿠팡 파트너스 링크 연결 방법 (2~50호)
 
-- 2~46호의 구매 버튼은 아직 링크가 없어 **`<button class="btn-buy is-pending" data-coupas="pending" data-model="…" disabled>`** 로 "쿠팡 최저가 보기 (링크 준비 중)" 비활성 상태입니다.
+- 2~50호의 구매 버튼은 아직 링크가 없어 **`<button class="btn-buy is-pending" data-coupas="pending" data-model="…" disabled>`** 로 "쿠팡 최저가 보기 (링크 준비 중)" 비활성 상태입니다.
 - 실제 단축 링크(`https://link.coupang.com/a/…`)를 받으면 해당 `<button>`을 아래처럼 `<a>`로 바꾸면 바로 켜집니다:
 
 ```html
@@ -140,7 +148,8 @@ robots.txt · sitemap.xml          검색엔진용 (sitemap 47개 URL)
 
 - 국내 일반의약품이라 온라인 판매가 불가한 4호의 3개 모델(페스 내추럴·코잘에스·피지오머 베이비)은 **`is-offline`** 버튼("약국 판매 — 온라인 구매 불가")으로 두고, 링크를 달지 않습니다. 해외직구 FESS 하이퍼토닉만 `pending` 버튼입니다.
 
-- 5·6·7호(산전 복대·산후 복대·손목보호대)와 8~46호 156개 모델은 모두 `pending` 버튼이며, 링크 발급 후 위 `<a>` 형식으로 바꿉니다. 단, 16호의 비판텐 연고(일반의약품)는 `is-offline`("약국 판매 — 온라인 구매 불가") 버튼입니다.
+- 5·6·7호(산전 복대·산후 복대·손목보호대)와 8~50호 172개 모델은 모두 `pending` 버튼이며, 링크 발급 후 위 `<a>` 형식으로 바꿉니다. 단, 16호의 비판텐 연고(일반의약품)는 `is-offline`("약국 판매 — 온라인 구매 불가") 버튼입니다.
+- 47호 ①·③(조르단·마더케이)은 칫솔+치약 합산 링크 1곳이라 모델당 버튼 1개로 합쳐 두었습니다.
 
 ## 이미지 규칙
 
@@ -151,7 +160,8 @@ robots.txt · sitemap.xml          검색엔진용 (sitemap 47개 URL)
 - 5호: 맘스데이 공식 홈페이지, 프라하우스 공식몰, 마미즈 공식몰, 베이비무브 공식몰.
 - 6호: 맘바디 공식몰, 마더케이 공식몰, 아나파코리아 공식몰, 프라하우스 공식몰.
 - 7호: 프라하우스 공식몰, 맘바디 공식몰, 말랑하니 공식몰, 아나파코리아 공식몰.
-- 8~46호: 각 브랜드·제조사 공식몰/공식 판매처 공개 제품 이미지 156장(글당 4장, `08-*.jpg`~`46-*.jpg`). 출처는 각 글 사진 캡션 참고.
+- 8~50호: 각 브랜드·제조사 공식몰/공식 판매처 공개 제품 이미지 172장(글당 4장, `08-*.jpg`~`50-*.jpg`). 출처는 각 글 사진 캡션 참고.
+- 47~50호: 조르단 코리아·29CM 오랄비 브랜드관·마더케이몰·몽디에스·마마망·종근당건강몰·드시모네몰·듀오락몰·닥터에디션·노르디코·뚜아모아·마롤로뜨·마미고 공개 이미지(글당 4장). 48호 드시모네 이미지는 1200×1200 RGB 최적화 PNG(442KB)로 경량화했습니다.
 - 홈 카드 커버(`cover-*.jpg`)는 위 실물 사진 4장을 1200×675로 합성한 콜라주입니다 (`cover-maternity-belt.jpg`, `cover-postpartum-belt.jpg`, `cover-wrist-brace.jpg` 포함).
 
 ## 주의
@@ -161,4 +171,5 @@ robots.txt · sitemap.xml          검색엔진용 (sitemap 47개 URL)
 - 모든 페이지에 대가성 문구를 상단·하단(글)과 하단 고정 바(전 페이지)에 표시합니다.
 - 개인정보(이메일·전화번호 등)는 이 저장소에 넣지 않습니다.
 - 4호(의약품)·16호(비판텐 연고) 글은 의학적 조언이 아니며, 약사·의사 상담 안내를 본문에 포함합니다. 16호 비판텐 연고는 일반의약품이라 온라인 구매 불가 배지로 안내합니다.
+- 48호(유아 유산균)·49호(아기 비타민D 드롭)는 건강기능식품이며 질병의 예방·치료를 위한 의약품이 아니라는 안내와 소아청소년과 상담 권고를 본문 상단·확인 항목에 포함합니다.
 - 5·6·7호(산전 복대·산후 복대·손목보호대) 글은 의료기기·치료 표현을 쓰지 않고 보조용품임을 밝히며, 산부인과·정형외과 상담 및 진료 우선 안내를 본문에 포함합니다.
