@@ -13,6 +13,162 @@
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="../assets/style.css?v=6">
+  <style>
+    /* 쿠파스 활성 링크 전환 버튼 (이 글 전용 스코프드 스타일) */
+    table.compare thead th .th-cta {
+      display: flex;
+      width: fit-content;
+      align-items: center;
+      gap: 4px;
+      margin-top: 6px;
+      padding: 4px 9px;
+      border: 1px solid #f0b9a4;
+      border-radius: 999px;
+      background: var(--cta-soft, #fff1ea);
+      color: var(--cta-dark, #9f3412);
+      font-size: .76rem;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -.01em;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    table.compare thead th .th-cta:hover,
+    table.compare thead th .th-cta:focus-visible {
+      background: var(--cta, #c2421a);
+      border-color: var(--cta, #c2421a);
+      color: #fff;
+    }
+
+    .pick-cta {
+      margin: 4px 0 18px;
+      padding: 16px 16px 14px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm, 12px);
+      box-shadow: var(--shadow-sm);
+    }
+    .pick-cta-title {
+      margin: 0 0 10px;
+      font-size: .92rem;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.4;
+    }
+    .pick-cta-title small {
+      display: block;
+      margin-top: 2px;
+      font-size: .78rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .pick-cta-btns {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .pick-cta-btns a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 11px 12px;
+      border-radius: 12px;
+      background: var(--cta-soft, #fff1ea);
+      border: 1px solid #f0b9a4;
+      color: var(--cta-dark, #9f3412);
+      font-size: .86rem;
+      font-weight: 800;
+      line-height: 1.35;
+      letter-spacing: -.01em;
+      text-decoration: none;
+    }
+    .pick-cta-btns a:hover,
+    .pick-cta-btns a:focus-visible {
+      background: var(--cta, #c2421a);
+      border-color: var(--cta, #c2421a);
+      color: #fff;
+    }
+    .pick-cta-btns a .arrow { flex: 0 0 auto; font-weight: 800; }
+    .pick-cta-note {
+      margin: 10px 0 0;
+      font-size: .74rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    @media (max-width: 640px) {
+      .pick-cta-btns { grid-template-columns: 1fr; }
+    }
+
+    /* 모바일 하단 고정 바 (768px 이하에서만 표시) */
+    .m-cta-bar { display: none; }
+    @media (max-width: 768px) {
+      .m-cta-bar {
+        display: block;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 130;
+        background: rgba(255, 253, 249, .97);
+        -webkit-backdrop-filter: blur(8px);
+        backdrop-filter: blur(8px);
+        border-top: 1px solid #f0b9a4;
+        box-shadow: 0 -6px 18px rgba(31, 42, 55, .10);
+        padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px));
+      }
+      .m-cta-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        max-width: 720px;
+        margin: 0 auto;
+      }
+      .m-cta-info {
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        line-height: 1.3;
+      }
+      .m-cta-info strong {
+        font-size: .82rem;
+        font-weight: 800;
+        color: var(--ink);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .m-cta-info small {
+        font-size: .68rem;
+        font-weight: 600;
+        color: var(--muted);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .m-cta-btn {
+        flex: 0 0 auto;
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        padding: 11px 15px;
+        border-radius: 12px;
+        background: var(--cta, #c2421a);
+        color: #fff;
+        font-size: .86rem;
+        font-weight: 800;
+        line-height: 1.2;
+        text-decoration: none;
+        white-space: nowrap;
+        box-shadow: 0 5px 14px rgba(194, 66, 26, .28);
+      }
+      .m-cta-btn:hover,
+      .m-cta-btn:focus-visible { background: var(--cta-dark, #9f3412); color: #fff; }
+      body.has-m-cta { padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
+      body.has-m-cta .partner-bar { display: none; }
+    }
+  </style>
 
   <!-- Open Graph -->
   <meta property="og:type" content="article">
@@ -142,7 +298,7 @@
   
   </script>
 </head>
-<body>
+<body class="has-m-cta">
   <a class="skip-link" href="#main">본문으로 바로가기</a>
 
   <header class="site-header">
@@ -213,9 +369,9 @@
           <thead>
             <tr>
               <th scope="col">구분</th>
-              <th scope="col"><span class="brand-dot" style="background:#1f4bd8" aria-hidden="true"></span>삼성 비스포크<br>DW30FB305</th>
-              <th scope="col"><span class="brand-dot" style="background:#0e7c66" aria-hidden="true"></span>쿠쿠 더 슬림<br>CDW-D0620TWE</th>
-              <th scope="col"><span class="brand-dot" style="background:#7c3aed" aria-hidden="true"></span>쉐프본 워시폴8 AI<br>WQP6-8404Y1-KR</th>
+              <th scope="col"><span class="brand-dot" style="background:#1f4bd8" aria-hidden="true"></span>삼성 비스포크<br>DW30FB305<a class="th-cta" href="https://link.coupang.com/a/jTlODqW5Ke" target="_blank" rel="sponsored noopener noreferrer" data-coupas="active" data-model="P1-1" aria-label="삼성 비스포크 DW30FB305 쿠팡 최저가 확인 — 새 창">최저가 확인 →</a></th>
+              <th scope="col"><span class="brand-dot" style="background:#0e7c66" aria-hidden="true"></span>쿠쿠 더 슬림<br>CDW-D0620TWE<a class="th-cta" href="https://link.coupang.com/a/jTlRbNcRye" target="_blank" rel="sponsored noopener noreferrer" data-coupas="active" data-model="P1-2" aria-label="쿠쿠 더 슬림 CDW-D0620TWE 쿠팡 최저가 확인 — 새 창">최저가 확인 →</a></th>
+              <th scope="col"><span class="brand-dot" style="background:#7c3aed" aria-hidden="true"></span>쉐프본 워시폴8 AI<br>WQP6-8404Y1-KR<a class="th-cta" href="https://link.coupang.com/a/jTl1FqMqmO" target="_blank" rel="sponsored noopener noreferrer" data-coupas="active" data-model="P1-3" aria-label="쉐프본 워시폴8 AI WQP6-8404Y1-KR 쿠팡 최저가 확인 — 새 창">최저가 확인 →</a></th>
               <th scope="col"><span class="brand-dot" style="background:#b4235a" aria-hidden="true"></span>LG 디오스 오브제컬렉션<br>DTC2NH</th>
             </tr>
           </thead>
@@ -354,7 +510,7 @@
 
           <p class="fit-line"><strong>이런 집에 추천:</strong> 한 대로 오래 무난하게 쓰고 싶고, A/S 안정성과 75℃ 젖병 전용 코스를 중시하는 집.</p>
 
-          <a class="btn-buy" href="https://link.coupang.com/a/jTlODqW5Ke" target="_blank" rel="sponsored noopener noreferrer" aria-label="삼성 비스포크 DW30FB305 (화이트 CW0·글램베이지 CE0) 쿠팡 최저가 보기 — 새 창">
+          <a class="btn-buy" href="https://link.coupang.com/a/jTlODqW5Ke" target="_blank" rel="sponsored noopener noreferrer" data-coupas="active" data-model="P1-1" aria-label="삼성 비스포크 DW30FB305 (화이트 CW0·글램베이지 CE0) 쿠팡 최저가 보기 — 새 창">
             <span><span class="btn-label">삼성 비스포크 DW30FB305 쿠팡 최저가 보기</span><small>쿠팡 파트너스 활동 링크 · 새 창으로 열립니다</small></span>
             <span class="arrow" aria-hidden="true">→</span>
           </a>
@@ -431,7 +587,7 @@
 
           <p class="fit-line"><strong>이런 집에 추천:</strong> 예산을 최우선으로 보고, 상판 깊이가 좁거나 젖병을 자주·많이 돌리는 집.</p>
 
-          <a class="btn-buy" href="https://link.coupang.com/a/jTlRbNcRye" target="_blank" rel="sponsored noopener noreferrer" aria-label="쿠쿠 더 슬림 CDW-D0620TWE 쿠팡 최저가 보기 — 새 창">
+          <a class="btn-buy" href="https://link.coupang.com/a/jTlRbNcRye" target="_blank" rel="sponsored noopener noreferrer" data-coupas="active" data-model="P1-2" aria-label="쿠쿠 더 슬림 CDW-D0620TWE 쿠팡 최저가 보기 — 새 창">
             <span><span class="btn-label">쿠쿠 더 슬림 CDW-D0620TWE 쿠팡 최저가 보기</span><small>쿠팡 파트너스 활동 링크 · 새 창으로 열립니다</small></span>
             <span class="arrow" aria-hidden="true">→</span>
           </a>
@@ -512,7 +668,7 @@
 
           <p class="fit-line"><strong>이런 집에 추천:</strong> 소독기 겸용 스펙(UV·열풍·단독건조)을 50만 원 이하로 원하고, 타공 부담이 있는 집.</p>
 
-          <a class="btn-buy" href="https://link.coupang.com/a/jTl1FqMqmO" target="_blank" rel="sponsored noopener noreferrer" aria-label="쉐프본 워시폴8 AI WQP6-8404Y1-KR 쿠팡 최저가 보기 — 새 창">
+          <a class="btn-buy" href="https://link.coupang.com/a/jTl1FqMqmO" target="_blank" rel="sponsored noopener noreferrer" data-coupas="active" data-model="P1-3" aria-label="쉐프본 워시폴8 AI WQP6-8404Y1-KR 쿠팡 최저가 보기 — 새 창">
             <span><span class="btn-label">쉐프본 워시폴8 AI WQP6-8404Y1-KR 쿠팡 최저가 보기</span><small>쿠팡 파트너스 활동 링크 · 새 창으로 열립니다</small></span>
             <span class="arrow" aria-hidden="true">→</span>
           </a>
@@ -667,6 +823,16 @@
         </div>
       </div>
 
+      <div class="pick-cta" role="group" aria-label="대표 추천 제품 쿠팡 최저가 바로가기">
+        <p class="pick-cta-title">대표 추천 3종, 쿠팡 최저가 바로 확인<small>가격은 2026-12-26 조회 기준이며, 판매처 재고에 따라 달라질 수 있습니다.</small></p>
+        <div class="pick-cta-btns">
+          <a href="https://link.coupang.com/a/jTlRbNcRye" target="_blank" rel="sponsored noopener noreferrer" data-coupas="active" data-model="P1-2" aria-label="쿠쿠 더 슬림 CDW-D0620TWE 쿠팡 최저가 확인 — 새 창"><span>쿠쿠 더 슬림 CDW-D0620TWE<br>최저가 확인</span><span class="arrow" aria-hidden="true">→</span></a>
+          <a href="https://link.coupang.com/a/jTl1FqMqmO" target="_blank" rel="sponsored noopener noreferrer" data-coupas="active" data-model="P1-3" aria-label="쉐프본 워시폴8 AI WQP6-8404Y1-KR 쿠팡 최저가 확인 — 새 창"><span>쉐프본 워시폴8 AI WQP6-8404Y1-KR<br>최저가 확인</span><span class="arrow" aria-hidden="true">→</span></a>
+          <a href="https://link.coupang.com/a/jTlODqW5Ke" target="_blank" rel="sponsored noopener noreferrer" data-coupas="active" data-model="P1-1" aria-label="삼성 비스포크 DW30FB305 쿠팡 최저가 확인 — 새 창"><span>삼성 비스포크 DW30FB305<br>최저가 확인</span><span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <p class="pick-cta-note">쿠팡 파트너스 활동 링크이며, 새 창으로 열립니다. 가격과 재고는 시간에 따라 달라질 수 있으니 상세페이지에서 확인하세요.</p>
+      </div>
+
       <div class="callout">
         <p>다시 한번 강조하면, <strong>가격은 2026년 12월 26일 조회 기준</strong>이고 판매처·카드 혜택·재고에 따라 달라집니다. 구매 전 각 상세페이지에서 현재 가격과 스펙을 꼭 확인하세요.</p>
       </div>
@@ -749,6 +915,17 @@
 
   <div class="partner-bar" role="note" aria-label="제휴 활동 고지">
     <p>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+  </div>
+
+  <!-- 모바일 하단 고정 전환 바 (768px 이하에서만 표시) -->
+  <div class="m-cta-bar" role="complementary" aria-label="대표 추천 쿠팡 최저가 바로가기">
+    <div class="m-cta-inner">
+      <span class="m-cta-info">
+        <strong>쿠쿠 더 슬림 CDW-D0620TWE</strong>
+        <small>쿠팡 파트너스 / 38만 원대 가성비 추천</small>
+      </span>
+      <a class="m-cta-btn" href="https://link.coupang.com/a/jTlRbNcRye" target="_blank" rel="sponsored noopener noreferrer" data-coupas="active" data-model="P1-2" aria-label="쿠쿠 더 슬림 CDW-D0620TWE 쿠팡 최저가 확인 — 새 창">최저가 확인 →</a>
+    </div>
   </div>
 </body>
 </html>
